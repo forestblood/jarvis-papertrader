@@ -248,3 +248,8 @@
 2026-11-28 12:50:26 [ruecksetzer] Durchlauf fertig: Wert 462.25 € (Start 500 €), 2 offene Position(en), 0 Aktion(en), US-Börse zu – nur Krypto
 2026-11-28 13:39:18 [momentum] Durchlauf fertig: Wert 490.25 € (Start 500 €), 0 offene Position(en), 0 Aktion(en), US-Börse zu – nur Krypto
 2026-11-28 13:39:18 [ruecksetzer] Durchlauf fertig: Wert 462.25 € (Start 500 €), 2 offene Position(en), 0 Aktion(en), US-Börse zu – nur Krypto
+2026-11-28 14:44:04 [momentum] Durchlauf fertig: Wert 490.25 € (Start 500 €), 0 offene Position(en), 0 Aktion(en), US-Börse zu – nur Krypto
+2026-11-28 14:44:05 [ruecksetzer] Verkauf AVAX/USD: Haltedauer 8 h erreicht (-1.2 %)
+2026-11-28 14:44:05 [ruecksetzer] Verkauf DOGE/USD: Haltedauer 8 h erreicht (-0.2 %)
+2026-11-28 14:44:05 [ruecksetzer] Kauf SOL/USD: RSI 23 (überverkauft), Kurs nahe Trend-EMA100
+2026-11-28 14:44:05 [ruecksetzer] Durchlauf fertig: Wert 461.99 € (Start 500 €), 2 offene Position(en), 3 Aktion(en), US-Börse zu – nur Krypto

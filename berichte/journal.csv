@@ -45,3 +45,6 @@ zeit,strategie,symbol,seite,menge,preis_usd,betrag_eur,gebuehr_eur,ergebnis_eur,
 2026-11-28 06:31,ruecksetzer,AVAXUSD,Kauf,8.30587,6.5414,48.95,1.00,,"RSI 25 (überverkauft), Kurs nahe Trend-EMA100"
 2026-11-28 06:31,ruecksetzer,DOGEUSD,Kauf,956.102,0.0569,49.01,1.00,,"RSI 21 (überverkauft), Kurs nahe Trend-EMA100"
 2026-11-28 11:17,ruecksetzer,LINKUSD,Verkauf,5.87195,9.1567,48.44,1.00,-2.47,RSI 56 erholt (-1.1 %)
+2026-11-28 14:44,ruecksetzer,AVAXUSD,Verkauf,8.28511,6.4379,48.05,1.00,-2.78,Haltedauer 8 h erreicht (-1.2 %)
+2026-11-28 14:44,ruecksetzer,DOGEUSD,Verkauf,953.712,0.0561,48.23,1.00,-2.66,Haltedauer 8 h erreicht (-0.2 %)
+2026-11-28 14:44,ruecksetzer,SOLUSD,Kauf,0.774655,70.2428,49.02,1.00,,"RSI 23 (überverkauft), Kurs nahe Trend-EMA100"
