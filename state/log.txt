@@ -338,3 +338,8 @@
 2026-11-29 20:46:43 [ruecksetzer] Durchlauf fertig: Wert 448.83 € (Start 500 €), 0 offene Position(en), 0 Aktion(en), US-Börse zu – nur Krypto
 2026-11-29 21:33:22 [momentum] Durchlauf fertig: Wert 490.25 € (Start 500 €), 0 offene Position(en), 0 Aktion(en), US-Börse zu – nur Krypto
 2026-11-29 21:33:23 [ruecksetzer] Durchlauf fertig: Wert 448.83 € (Start 500 €), 0 offene Position(en), 0 Aktion(en), US-Börse zu – nur Krypto
+2026-11-29 22:25:02 [momentum] Durchlauf fertig: Wert 490.25 € (Start 500 €), 0 offene Position(en), 0 Aktion(en), US-Börse zu – nur Krypto
+2026-11-29 22:25:03 [ruecksetzer] Kauf AVAX/USD: RSI 30 (überverkauft), Kurs nahe Trend-EMA100
+2026-11-29 22:25:03 [ruecksetzer] Kauf BTC/USD: RSI 26 (überverkauft), Kurs nahe Trend-EMA100
+2026-11-29 22:25:03 [ruecksetzer] Kauf ETH/USD: RSI 26 (überverkauft), Kurs nahe Trend-EMA100
+2026-11-29 22:25:03 [ruecksetzer] Durchlauf fertig: Wert 448.83 € (Start 500 €), 0 offene Position(en), 3 Aktion(en), US-Börse zu – nur Krypto

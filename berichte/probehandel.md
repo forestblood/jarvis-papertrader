@@ -3,7 +3,7 @@ type: topic
 tags: [finanzen, trading]
 ---
 
-# Probehandel – Stand 2026-11-29 21:33
+# Probehandel – Stand 2026-11-29 22:24
 
 Simulation mit virtuellem Geld bei Alpaca (Paper Trading), kein echtes Geld. Jede Order kostet hier wie bei Trade Republic 1 €.
 
@@ -17,12 +17,23 @@ Simulation mit virtuellem Geld bei Alpaca (Paper Trading), kein echtes Geld. Jed
 
 | Startkapital | Wert jetzt | Rendite | Trades | Gewinnquote | Gebühren |
 |---|---|---|---|---|---|
-| 500 € | 448.83 € | -10.23 % | 25 | 0.0 % | 50.00 € |
+| 500 € | 445.74 € | -10.85 % | 25 | 0.0 % | 53.00 € |
+
+Offene Positionen:
+
+| Symbol | Wert | Ergebnis |
+|---|---|---|
+| AVAXUSD | 49.03 € | +0.47 % |
+| BTCUSD | 48.91 € | +0.00 % |
+| ETHUSD | 48.96 € | +0.10 % |
 
 ## Letzte Ausführungen
 
 | Zeit | Strategie | Symbol | Seite | Betrag | Ergebnis | Grund |
 |---|---|---|---|---|---|---|
+| 2026-11-29 22:25 | ruecksetzer | ETHUSD | Kauf | 49.03 € |  | RSI 26 (überverkauft), Kurs nahe Trend-EMA100 |
+| 2026-11-29 22:25 | ruecksetzer | BTCUSD | Kauf | 49.03 € |  | RSI 26 (überverkauft), Kurs nahe Trend-EMA100 |
+| 2026-11-29 22:25 | ruecksetzer | AVAXUSD | Kauf | 48.92 € |  | RSI 30 (überverkauft), Kurs nahe Trend-EMA100 |
 | 2026-11-29 12:58 | ruecksetzer | DOGEUSD | Verkauf | 48.90 € | -1.99 € | RSI 62 erholt (+0.5 %) |
 | 2026-11-29 12:58 | ruecksetzer | BTCUSD | Verkauf | 49.17 € | -1.73 € | RSI 62 erholt (+0.6 %) |
 | 2026-11-29 12:58 | ruecksetzer | AVAXUSD | Verkauf | 48.56 € | -2.3 € | RSI 56 erholt (-0.9 %) |
@@ -35,6 +46,3 @@ Simulation mit virtuellem Geld bei Alpaca (Paper Trading), kein echtes Geld. Jed
 | 2026-11-28 14:44 | ruecksetzer | SOLUSD | Kauf | 49.02 € |  | RSI 23 (überverkauft), Kurs nahe Trend-EMA100 |
 | 2026-11-28 14:44 | ruecksetzer | DOGEUSD | Verkauf | 48.23 € | -2.66 € | Haltedauer 8 h erreicht (-0.2 %) |
 | 2026-11-28 14:44 | ruecksetzer | AVAXUSD | Verkauf | 48.05 € | -2.78 € | Haltedauer 8 h erreicht (-1.2 %) |
-| 2026-11-28 11:17 | ruecksetzer | LINKUSD | Verkauf | 48.44 € | -2.47 € | RSI 56 erholt (-1.1 %) |
-| 2026-11-28 06:31 | ruecksetzer | DOGEUSD | Kauf | 49.01 € |  | RSI 21 (überverkauft), Kurs nahe Trend-EMA100 |
-| 2026-11-28 06:31 | ruecksetzer | AVAXUSD | Kauf | 48.95 € |  | RSI 25 (überverkauft), Kurs nahe Trend-EMA100 |
