@@ -305,3 +305,5 @@
 2026-11-29 09:38:56 [ruecksetzer] Kauf BTC/USD: RSI 19 (überverkauft), Kurs nahe Trend-EMA100
 2026-11-29 09:38:56 [ruecksetzer] Kauf DOGE/USD: RSI 27 (überverkauft), Kurs nahe Trend-EMA100
 2026-11-29 09:38:56 [ruecksetzer] Durchlauf fertig: Wert 455.18 € (Start 500 €), 0 offene Position(en), 3 Aktion(en), US-Börse zu – nur Krypto
+2026-11-29 10:30:33 [momentum] Durchlauf fertig: Wert 490.25 € (Start 500 €), 0 offene Position(en), 0 Aktion(en), US-Börse zu – nur Krypto
+2026-11-29 10:30:35 [ruecksetzer] Durchlauf fertig: Wert 452.06 € (Start 500 €), 3 offene Position(en), 0 Aktion(en), US-Börse zu – nur Krypto

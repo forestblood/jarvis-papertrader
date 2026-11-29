@@ -1,8 +1,8 @@
 {
  "start_eur": 500,
- "cash_eur": 405.21834940955785,
- "gebuehren_eur": 45.0,
- "last_fill": "2026-11-29T08:38:56.629035846Z",
+ "cash_eur": 305.19473131449405,
+ "gebuehren_eur": 47.0,
+ "last_fill": "2026-11-29T08:38:56.667597Z",
  "seen_orders": [
   "c66dc965-f411-4825-8575-8ce377c45ebb",
   "e111ea38-3707-40ef-95dc-fd956b1e65c5",
@@ -48,7 +48,9 @@
   "74f3df43-2adc-490a-b1f9-3da8d4728533",
   "ca929b96-02ac-4db9-a2a3-befbfdec7fa3",
   "f38f15b5-3a34-4f5f-8188-48b0f9bc236f",
-  "36ff170c-8bc5-4413-ba18-1244c13a4e5b"
+  "36ff170c-8bc5-4413-ba18-1244c13a4e5b",
+  "b962f394-6add-4d49-aad8-fefdf32ca86e",
+  "676c9477-bf68-4f09-98b1-95d6e2c34f23"
  ],
  "entries": {
   "BTCUSD": "2026-11-29T08:38:56.071643+00:00",
@@ -58,20 +60,17 @@
   "SOLUSD": "2026-11-28T13:44:02.756888+00:00",
   "LINKUSD": "2026-11-28T19:44:44.886285+00:00"
  },
- "reasons": {
-  "b962f394-6add-4d49-aad8-fefdf32ca86e": "RSI 19 (\u00fcberverkauft), Kurs nahe Trend-EMA100",
-  "676c9477-bf68-4f09-98b1-95d6e2c34f23": "RSI 27 (\u00fcberverkauft), Kurs nahe Trend-EMA100"
- },
+ "reasons": {},
  "day": "2026-11-29",
  "day_start_equity": 455.1762281523924,
  "lots": {
   "BTCUSD": {
-   "qty": 4.56399999999987e-06,
-   "cost_eur": 0.25258384524889976
+   "qty": 0.0009317719999999999,
+   "cost_eur": 50.270596698877725
   },
   "DOGEUSD": {
-   "qty": 14.580711893000057,
-   "cost_eur": 0.7627477696043172
+   "qty": 986.011203678,
+   "cost_eur": 50.768353011039316
   },
   "ETHUSD": {
    "qty": 0.00016294499999999768,
