@@ -1,5 +1,5 @@
 {
- "stand": "2026-11-29 22:24",
+ "stand": "2026-11-29 23:13",
  "hinweis": "Probehandel bei Alpaca (Paper). Kein echtes Geld. Gebühren wie Trade Republic simuliert (1 € je Order).",
  "strategien": {
   "momentum": {
@@ -26,8 +26,8 @@
   },
   "ruecksetzer": {
    "start_eur": 500,
-   "wert_eur": 445.74,
-   "rendite_prozent": -10.85,
+   "wert_eur": 444.42,
+   "rendite_prozent": -11.12,
    "bargeld_eur": 298.84,
    "gebuehren_eur": 53.0,
    "trades_abgeschlossen": 25,
@@ -41,27 +41,27 @@
      "menge": 8.455138955,
      "seit": "2026-11-29T21:24:59.310106+00:00",
      "einstand_usd": 6.4066,
-     "kurs_usd": 6.4368,
-     "wert_eur": 49.03,
-     "ergebnis_prozent": 0.47
+     "kurs_usd": 6.371,
+     "wert_eur": 48.53,
+     "ergebnis_prozent": -0.56
     },
     {
      "symbol": "BTCUSD",
      "menge": 0.000908583,
      "seit": "2026-11-29T21:24:59.310106+00:00",
      "einstand_usd": 59751.84,
-     "kurs_usd": 59753.57,
-     "wert_eur": 48.91,
-     "ergebnis_prozent": 0.0
+     "kurs_usd": 59304.04,
+     "wert_eur": 48.54,
+     "ergebnis_prozent": -0.75
     },
     {
      "symbol": "ETHUSD",
      "menge": 0.032916468,
      "seit": "2026-11-29T21:24:59.310106+00:00",
      "einstand_usd": 1649.24,
-     "kurs_usd": 1650.88,
-     "wert_eur": 48.96,
-     "ergebnis_prozent": 0.1
+     "kurs_usd": 1635.6,
+     "wert_eur": 48.5,
+     "ergebnis_prozent": -0.83
     }
    ],
    "gesperrt": null,

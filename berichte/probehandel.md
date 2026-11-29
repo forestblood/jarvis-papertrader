@@ -3,7 +3,7 @@ type: topic
 tags: [finanzen, trading]
 ---
 
-# Probehandel – Stand 2026-11-29 22:24
+# Probehandel – Stand 2026-11-29 23:13
 
 Simulation mit virtuellem Geld bei Alpaca (Paper Trading), kein echtes Geld. Jede Order kostet hier wie bei Trade Republic 1 €.
 
@@ -17,15 +17,15 @@ Simulation mit virtuellem Geld bei Alpaca (Paper Trading), kein echtes Geld. Jed
 
 | Startkapital | Wert jetzt | Rendite | Trades | Gewinnquote | Gebühren |
 |---|---|---|---|---|---|
-| 500 € | 445.74 € | -10.85 % | 25 | 0.0 % | 53.00 € |
+| 500 € | 444.42 € | -11.12 % | 25 | 0.0 % | 53.00 € |
 
 Offene Positionen:
 
 | Symbol | Wert | Ergebnis |
 |---|---|---|
-| AVAXUSD | 49.03 € | +0.47 % |
-| BTCUSD | 48.91 € | +0.00 % |
-| ETHUSD | 48.96 € | +0.10 % |
+| AVAXUSD | 48.53 € | -0.56 % |
+| BTCUSD | 48.54 € | -0.75 % |
+| ETHUSD | 48.50 € | -0.83 % |
 
 ## Letzte Ausführungen
 
