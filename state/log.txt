@@ -389,3 +389,5 @@
 2026-11-30 19:40:17 [ruecksetzer] Durchlauf fertig: Wert 442.50 € (Start 500 €), 0 offene Position(en), 1 Aktion(en)
 2026-11-30 20:45:56 [momentum] Durchlauf fertig: Wert 490.25 € (Start 500 €), 0 offene Position(en), 0 Aktion(en)
 2026-11-30 20:45:57 [ruecksetzer] Durchlauf fertig: Wert 441.17 € (Start 500 €), 1 offene Position(en), 0 Aktion(en)
+2026-11-30 21:28:04 [momentum] Durchlauf fertig: Wert 490.25 € (Start 500 €), 0 offene Position(en), 0 Aktion(en)
+2026-11-30 21:28:05 [ruecksetzer] Durchlauf fertig: Wert 441.04 € (Start 500 €), 1 offene Position(en), 0 Aktion(en)
