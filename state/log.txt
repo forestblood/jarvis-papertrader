@@ -350,3 +350,6 @@
 2026-11-30 00:37:01 [momentum] Durchlauf fertig: Wert 490.25 € (Start 500 €), 0 offene Position(en), 0 Aktion(en), US-Börse zu – nur Krypto
 2026-11-30 00:37:01 [ruecksetzer] Verkauf BTC/USD: RSI 57 erholt (-0.2 %)
 2026-11-30 00:37:01 [ruecksetzer] Durchlauf fertig: Wert 444.44 € (Start 500 €), 3 offene Position(en), 1 Aktion(en), US-Börse zu – nur Krypto
+2026-11-30 01:24:58 [momentum] Durchlauf fertig: Wert 490.25 € (Start 500 €), 0 offene Position(en), 0 Aktion(en), US-Börse zu – nur Krypto
+2026-11-30 01:24:59 [ruecksetzer] Verkauf ETH/USD: RSI 58 erholt (+0.1 %)
+2026-11-30 01:24:59 [ruecksetzer] Durchlauf fertig: Wert 444.11 € (Start 500 €), 2 offene Position(en), 1 Aktion(en), US-Börse zu – nur Krypto
