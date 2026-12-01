@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-01 05:21",
+ "stand": "2026-12-01 07:42",
  "hinweis": "Probehandel bei Alpaca (Paper). Kein echtes Geld. Gebühren wie Trade Republic simuliert (1 € je Order).",
  "strategien": {
   "momentum": {
@@ -26,16 +26,26 @@
   },
   "ruecksetzer": {
    "start_eur": 500,
-   "wert_eur": 440.57,
-   "rendite_prozent": -11.89,
-   "bargeld_eur": 440.57,
-   "gebuehren_eur": 58.0,
+   "wert_eur": 439.72,
+   "rendite_prozent": -12.06,
+   "bargeld_eur": 390.55,
+   "gebuehren_eur": 59.0,
    "trades_abgeschlossen": 29,
    "gewinnquote_prozent": 0.0,
    "ergebnis_heute_eur": 0,
    "bester_trade_eur": -1.0,
    "schlechtester_trade_eur": -2.78,
-   "positionen": [],
+   "positionen": [
+    {
+     "symbol": "DOGEUSD",
+     "menge": 916.94376426,
+     "seit": "2026-12-01T06:42:08.748134+00:00",
+     "einstand_usd": 0.0592,
+     "kurs_usd": 0.0595,
+     "wert_eur": 49.17,
+     "ergebnis_prozent": 0.56
+    }
+   ],
    "gesperrt": null,
    "name": "Rücksetzer kaufen",
    "regeln": {
