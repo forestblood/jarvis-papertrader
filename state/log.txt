@@ -429,3 +429,8 @@
 2026-12-01 23:46:10 [ruecksetzer] Durchlauf fertig: Wert 436.83 € (Start 500 €), 1 offene Position(en), 2 Aktion(en), US-Börse zu – nur Krypto
 2026-12-02 01:20:31 [momentum] Durchlauf fertig: Wert 490.25 € (Start 500 €), 0 offene Position(en), 0 Aktion(en), US-Börse zu – nur Krypto
 2026-12-02 01:20:31 [ruecksetzer] Durchlauf fertig: Wert 435.02 € (Start 500 €), 3 offene Position(en), 0 Aktion(en), US-Börse zu – nur Krypto
+2026-12-02 03:42:33 [momentum] Durchlauf fertig: Wert 490.25 € (Start 500 €), 0 offene Position(en), 0 Aktion(en), US-Börse zu – nur Krypto
+2026-12-02 03:42:35 [ruecksetzer] Verkauf AVAX/USD: RSI 64 erholt (+0.2 %)
+2026-12-02 03:42:35 [ruecksetzer] Verkauf BTC/USD: RSI 67 erholt (-0.9 %)
+2026-12-02 03:42:35 [ruecksetzer] Verkauf DOGE/USD: RSI 66 erholt (+0.6 %)
+2026-12-02 03:42:35 [ruecksetzer] Durchlauf fertig: Wert 435.03 € (Start 500 €), 3 offene Position(en), 3 Aktion(en), US-Börse zu – nur Krypto

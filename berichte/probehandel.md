@@ -3,7 +3,7 @@ type: topic
 tags: [finanzen, trading]
 ---
 
-# Probehandel – Stand 2026-12-02 01:20
+# Probehandel – Stand 2026-12-02 03:42
 
 Simulation mit virtuellem Geld bei Alpaca (Paper Trading), kein echtes Geld. Jede Order kostet hier wie bei Trade Republic 1 €.
 
@@ -17,20 +17,15 @@ Simulation mit virtuellem Geld bei Alpaca (Paper Trading), kein echtes Geld. Jed
 
 | Startkapital | Wert jetzt | Rendite | Trades | Gewinnquote | Gebühren |
 |---|---|---|---|---|---|
-| 500 € | 435.02 € | -13.00 % | 30 | 0.0 % | 63.00 € |
-
-Offene Positionen:
-
-| Symbol | Wert | Ergebnis |
-|---|---|---|
-| AVAXUSD | 48.95 € | +0.17 % |
-| BTCUSD | 48.47 € | -0.88 % |
-| DOGEUSD | 49.21 € | +0.59 % |
+| 500 € | 432.41 € | -13.52 % | 33 | 0.0 % | 66.00 € |
 
 ## Letzte Ausführungen
 
 | Zeit | Strategie | Symbol | Seite | Betrag | Ergebnis | Grund |
 |---|---|---|---|---|---|---|
+| 2026-12-02 03:42 | ruecksetzer | DOGEUSD | Verkauf | 49.39 € | -1.54 € | RSI 66 erholt (+0.6 %) |
+| 2026-12-02 03:42 | ruecksetzer | BTCUSD | Verkauf | 48.70 € | -2.18 € | RSI 67 erholt (-0.9 %) |
+| 2026-12-02 03:42 | ruecksetzer | AVAXUSD | Verkauf | 48.92 € | -1.93 € | RSI 64 erholt (+0.2 %) |
 | 2026-12-01 23:46 | ruecksetzer | DOGEUSD | Kauf | 49.04 € |  | RSI 23 (überverkauft), Kurs nahe Trend-EMA100 |
 | 2026-12-01 23:46 | ruecksetzer | AVAXUSD | Kauf | 48.99 € |  | RSI 16 (überverkauft), Kurs nahe Trend-EMA100 |
 | 2026-12-01 22:08 | ruecksetzer | BTCUSD | Kauf | 49.02 € |  | RSI 30 (überverkauft), Kurs nahe Trend-EMA100 |
@@ -43,6 +38,3 @@ Offene Positionen:
 | 2026-11-30 00:37 | ruecksetzer | BTCUSD | Verkauf | 48.78 € | -2.12 € | RSI 57 erholt (-0.2 %) |
 | 2026-11-29 22:25 | ruecksetzer | ETHUSD | Kauf | 49.03 € |  | RSI 26 (überverkauft), Kurs nahe Trend-EMA100 |
 | 2026-11-29 22:25 | ruecksetzer | BTCUSD | Kauf | 49.03 € |  | RSI 26 (überverkauft), Kurs nahe Trend-EMA100 |
-| 2026-11-29 22:25 | ruecksetzer | AVAXUSD | Kauf | 48.92 € |  | RSI 30 (überverkauft), Kurs nahe Trend-EMA100 |
-| 2026-11-29 12:58 | ruecksetzer | DOGEUSD | Verkauf | 48.90 € | -1.99 € | RSI 62 erholt (+0.5 %) |
-| 2026-11-29 12:58 | ruecksetzer | BTCUSD | Verkauf | 49.17 € | -1.73 € | RSI 62 erholt (+0.6 %) |
