@@ -465,3 +465,5 @@
 2026-12-03 06:59:50 [ruecksetzer] Verkauf SOL/USD: Stop-Loss bei -4.4 %
 2026-12-03 06:59:50 [ruecksetzer] Kauf LINK/USD: RSI 20 (überverkauft), Kurs nahe Trend-EMA100
 2026-12-03 06:59:50 [ruecksetzer] Durchlauf fertig: Wert 426.96 € (Start 500 €), 1 offene Position(en), 2 Aktion(en), US-Börse zu – nur Krypto
+2026-12-03 09:17:57 [momentum] Durchlauf fertig: Wert 490.25 € (Start 500 €), 0 offene Position(en), 0 Aktion(en), US-Börse zu – nur Krypto
+2026-12-03 09:17:57 [ruecksetzer] Durchlauf fertig: Wert 424.37 € (Start 500 €), 1 offene Position(en), 0 Aktion(en), US-Börse zu – nur Krypto
