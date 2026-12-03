@@ -476,3 +476,6 @@
 2026-12-03 16:36:18 [ruecksetzer] Durchlauf fertig: Wert 421.97 € (Start 500 €), 0 offene Position(en), 0 Aktion(en)
 2026-12-03 18:37:30 [momentum] Durchlauf fertig: Wert 490.25 € (Start 500 €), 0 offene Position(en), 0 Aktion(en)
 2026-12-03 18:37:30 [ruecksetzer] Durchlauf fertig: Wert 421.97 € (Start 500 €), 0 offene Position(en), 0 Aktion(en)
+2026-12-03 20:24:57 [momentum] Durchlauf fertig: Wert 490.25 € (Start 500 €), 0 offene Position(en), 0 Aktion(en)
+2026-12-03 20:24:58 [ruecksetzer] Kauf BTC/USD: RSI 27 (überverkauft), Kurs nahe Trend-EMA100
+2026-12-03 20:24:58 [ruecksetzer] Durchlauf fertig: Wert 421.97 € (Start 500 €), 0 offene Position(en), 1 Aktion(en)
