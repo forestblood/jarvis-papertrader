@@ -479,3 +479,7 @@
 2026-12-03 20:24:57 [momentum] Durchlauf fertig: Wert 490.25 € (Start 500 €), 0 offene Position(en), 0 Aktion(en)
 2026-12-03 20:24:58 [ruecksetzer] Kauf BTC/USD: RSI 27 (überverkauft), Kurs nahe Trend-EMA100
 2026-12-03 20:24:58 [ruecksetzer] Durchlauf fertig: Wert 421.97 € (Start 500 €), 0 offene Position(en), 1 Aktion(en)
+2026-12-03 22:23:24 [momentum] Kauf AVAX/USD: Ausbruch über 60-Min-Hoch 6.28, Volumen 65.9x
+2026-12-03 22:23:24 [momentum] Durchlauf fertig: Wert 490.25 € (Start 500 €), 0 offene Position(en), 1 Aktion(en), US-Börse zu – nur Krypto
+2026-12-03 22:23:24 [ruecksetzer] Verkauf BTC/USD: Gewinnziel bei 3.9 %
+2026-12-03 22:23:24 [ruecksetzer] Durchlauf fertig: Wert 422.76 € (Start 500 €), 1 offene Position(en), 1 Aktion(en), US-Börse zu – nur Krypto

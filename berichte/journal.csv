@@ -80,3 +80,5 @@ zeit,strategie,symbol,seite,menge,preis_usd,betrag_eur,gebuehr_eur,ergebnis_eur,
 2026-12-03 06:59,ruecksetzer,LINKUSD,Kauf,6.30203,8.6386,49.05,1.00,,"RSI 20 (überverkauft), Kurs nahe Trend-EMA100"
 2026-12-03 11:56,ruecksetzer,LINKUSD,Verkauf,6.28628,8.3269,47.16,1.00,-3.77,Stop-Loss bei -3.4 %
 2026-12-03 20:24,ruecksetzer,BTCUSD,Kauf,0.0010512,51781.9900,49.04,1.00,,"RSI 27 (überverkauft), Kurs nahe Trend-EMA100"
+2026-12-03 22:23,momentum,AVAXUSD,Kauf,8.56866,6.3423,48.96,1.00,,"Ausbruch über 60-Min-Hoch 6.28, Volumen 65.9x"
+2026-12-03 22:23,ruecksetzer,BTCUSD,Verkauf,0.00104857,54004.3400,51.02,1.00,-0.0,Gewinnziel bei 3.9 %
