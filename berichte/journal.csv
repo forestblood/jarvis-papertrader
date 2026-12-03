@@ -78,3 +78,4 @@ zeit,strategie,symbol,seite,menge,preis_usd,betrag_eur,gebuehr_eur,ergebnis_eur,
 2026-12-03 04:47,ruecksetzer,AVAXUSD,Verkauf,8.48058,6.4205,49.05,1.00,-2.05,RSI 55 erholt (-0.7 %)
 2026-12-03 06:59,ruecksetzer,SOLUSD,Verkauf,0.763587,67.7727,46.62,1.00,-4.26,Stop-Loss bei -4.4 %
 2026-12-03 06:59,ruecksetzer,LINKUSD,Kauf,6.30203,8.6386,49.05,1.00,,"RSI 20 (überverkauft), Kurs nahe Trend-EMA100"
+2026-12-03 11:56,ruecksetzer,LINKUSD,Verkauf,6.28628,8.3269,47.16,1.00,-3.77,Stop-Loss bei -3.4 %
