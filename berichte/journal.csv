@@ -84,3 +84,4 @@ zeit,strategie,symbol,seite,menge,preis_usd,betrag_eur,gebuehr_eur,ergebnis_eur,
 2026-12-03 22:23,ruecksetzer,BTCUSD,Verkauf,0.00104857,54004.3400,51.02,1.00,-0.0,Gewinnziel bei 3.9 %
 2026-12-04 04:06,momentum,AVAXUSD,Verkauf,8.54724,6.1757,47.55,1.00,-3.28,Stop-Loss bei -2.9 %
 2026-12-04 18:59,ruecksetzer,BTCUSD,Kauf,0.00108638,50096.5300,49.03,1.00,,"RSI 26 (überverkauft), Kurs nahe Trend-EMA100"
+2026-12-04 19:57,ruecksetzer,BTCUSD,Verkauf,0.00108366,48956.5000,47.79,1.00,-3.14,Stop-Loss bei -2.2 %
