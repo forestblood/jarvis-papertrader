@@ -522,3 +522,5 @@
 2026-12-04 19:57:15 [momentum] Durchlauf fertig: Wert 486.85 € (Start 500 €), 0 offene Position(en), 0 Aktion(en)
 2026-12-04 19:57:15 [ruecksetzer] Verkauf BTC/USD: Stop-Loss bei -2.2 %
 2026-12-04 19:57:15 [ruecksetzer] Durchlauf fertig: Wert 419.76 € (Start 500 €), 1 offene Position(en), 1 Aktion(en)
+2026-12-04 21:00:06 [momentum] Durchlauf fertig: Wert 486.85 € (Start 500 €), 0 offene Position(en), 0 Aktion(en)
+2026-12-04 21:00:08 [ruecksetzer] Durchlauf fertig: Wert 418.71 € (Start 500 €), 0 offene Position(en), 0 Aktion(en)
