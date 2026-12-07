@@ -3,7 +3,7 @@ type: topic
 tags: [finanzen, trading]
 ---
 
-# Probehandel – Stand 2026-12-07 16:02
+# Probehandel – Stand 2026-12-07 17:06
 
 Simulation mit virtuellem Geld bei Alpaca (Paper Trading), kein echtes Geld. Jede Order kostet hier wie bei Trade Republic 1 €.
 
@@ -17,19 +17,15 @@ Simulation mit virtuellem Geld bei Alpaca (Paper Trading), kein echtes Geld. Jed
 
 | Startkapital | Wert jetzt | Rendite | Trades | Gewinnquote | Gebühren |
 |---|---|---|---|---|---|
-| 500 € | 365.84 € | -26.83 % | 38 | 0.0 % | 79.00 € |
-
-Offene Positionen:
-
-| Symbol | Wert | Ergebnis |
-|---|---|---|
-| AVAXUSD | 48.34 € | -0.92 % |
-| BTCUSD | 48.76 € | -0.31 % |
+| 500 € | 412.39 € | -17.52 % | 41 | 0.0 % | 82.00 € |
 
 ## Letzte Ausführungen
 
 | Zeit | Strategie | Symbol | Seite | Betrag | Ergebnis | Grund |
 |---|---|---|---|---|---|---|
+| 2026-12-07 17:06 | ruecksetzer | BTCUSD | Verkauf | 49.85 € | -1.11 € | RSI 62 erholt (+2.0 %) |
+| 2026-12-07 17:06 | ruecksetzer | AVAXUSD | Verkauf | 48.87 € | -2.08 € | RSI 56 erholt (-0.4 %) |
+| 2026-12-07 16:02 | ruecksetzer | ETHUSD | Verkauf | 47.93 € | -3.01 € | Stop-Loss bei -2.5 % |
 | 2026-12-07 13:42 | ruecksetzer | BTCUSD | Kauf | 49.03 € |  | RSI 23 (überverkauft), Kurs nahe Trend-EMA100 |
 | 2026-12-07 13:42 | ruecksetzer | AVAXUSD | Kauf | 48.92 € |  | RSI 22 (überverkauft), Kurs nahe Trend-EMA100 |
 | 2026-12-07 11:55 | ruecksetzer | ETHUSD | Kauf | 49.03 € |  | RSI 29 (überverkauft), Kurs nahe Trend-EMA100 |
@@ -42,6 +38,3 @@ Offene Positionen:
 | 2026-12-04 04:06 | momentum | AVAXUSD | Verkauf | 47.55 € | -3.28 € | Stop-Loss bei -2.9 % |
 | 2026-12-03 22:23 | ruecksetzer | BTCUSD | Verkauf | 51.02 € | -0.0 € | Gewinnziel bei 3.9 % |
 | 2026-12-03 22:23 | momentum | AVAXUSD | Kauf | 48.96 € |  | Ausbruch über 60-Min-Hoch 6.28, Volumen 65.9x |
-| 2026-12-03 20:24 | ruecksetzer | BTCUSD | Kauf | 49.04 € |  | RSI 27 (überverkauft), Kurs nahe Trend-EMA100 |
-| 2026-12-03 11:56 | ruecksetzer | LINKUSD | Verkauf | 47.16 € | -3.77 € | Stop-Loss bei -3.4 % |
-| 2026-12-03 06:59 | ruecksetzer | LINKUSD | Kauf | 49.05 € |  | RSI 20 (überverkauft), Kurs nahe Trend-EMA100 |
