@@ -1,11 +1,11 @@
 {
- "stand": "2026-12-07 03:05",
+ "stand": "2026-12-07 04:00",
  "hinweis": "Probehandel bei Alpaca (Paper). Kein echtes Geld. Gebühren wie Trade Republic simuliert (1 € je Order).",
  "strategien": {
   "momentum": {
    "start_eur": 500,
-   "wert_eur": 484.55,
-   "rendite_prozent": -3.09,
+   "wert_eur": 485.64,
+   "rendite_prozent": -2.87,
    "bargeld_eur": 386.77,
    "gebuehren_eur": 12.0,
    "trades_abgeschlossen": 5,
@@ -19,18 +19,18 @@
      "menge": 0.001161337,
      "seit": "2026-12-07T02:05:41.186279+00:00",
      "einstand_usd": 46744.03,
-     "kurs_usd": 46719.92,
-     "wert_eur": 48.88,
-     "ergebnis_prozent": -0.05
+     "kurs_usd": 47177.4,
+     "wert_eur": 49.36,
+     "ergebnis_prozent": 0.93
     },
     {
      "symbol": "ETHUSD",
      "menge": 0.03746513,
      "seit": "2026-12-07T02:05:41.186279+00:00",
      "einstand_usd": 1449.557,
-     "kurs_usd": 1448.618,
-     "wert_eur": 48.89,
-     "ergebnis_prozent": -0.07
+     "kurs_usd": 1466.806,
+     "wert_eur": 49.51,
+     "ergebnis_prozent": 1.19
     }
    ],
    "gesperrt": null,
