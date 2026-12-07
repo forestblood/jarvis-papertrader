@@ -90,3 +90,5 @@ zeit,strategie,symbol,seite,menge,preis_usd,betrag_eur,gebuehr_eur,ergebnis_eur,
 2026-12-07 10:46,momentum,ETHUSD,Verkauf,0.0374651,1504.4200,50.78,1.00,-0.19,Gewinnziel bei 4.2 %
 2026-12-07 11:55,momentum,BTCUSD,Verkauf,0.00116134,47627.7122,49.83,1.00,-1.07,Haltedauer 9 h erreicht (+2.0 %)
 2026-12-07 11:55,ruecksetzer,ETHUSD,Kauf,0.0366533,1484.7100,49.03,1.00,,"RSI 29 (überverkauft), Kurs nahe Trend-EMA100"
+2026-12-07 13:42,ruecksetzer,AVAXUSD,Kauf,9.58291,5.6660,48.92,1.00,,"RSI 22 (überverkauft), Kurs nahe Trend-EMA100"
+2026-12-07 13:42,ruecksetzer,BTCUSD,Kauf,0.00116024,46909.4600,49.03,1.00,,"RSI 23 (überverkauft), Kurs nahe Trend-EMA100"

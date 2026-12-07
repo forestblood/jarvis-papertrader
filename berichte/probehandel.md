@@ -3,7 +3,7 @@ type: topic
 tags: [finanzen, trading]
 ---
 
-# Probehandel – Stand 2026-12-07 12:45
+# Probehandel – Stand 2026-12-07 13:42
 
 Simulation mit virtuellem Geld bei Alpaca (Paper Trading), kein echtes Geld. Jede Order kostet hier wie bei Trade Republic 1 €.
 
@@ -17,18 +17,22 @@ Simulation mit virtuellem Geld bei Alpaca (Paper Trading), kein echtes Geld. Jed
 
 | Startkapital | Wert jetzt | Rendite | Trades | Gewinnquote | Gebühren |
 |---|---|---|---|---|---|
-| 500 € | 417.55 € | -16.49 % | 38 | 0.0 % | 77.00 € |
+| 500 € | 415.06 € | -16.99 % | 38 | 0.0 % | 79.00 € |
 
 Offene Positionen:
 
 | Symbol | Wert | Ergebnis |
 |---|---|---|
-| ETHUSD | 48.87 € | -0.07 % |
+| AVAXUSD | 49.21 € | +0.84 % |
+| BTCUSD | 48.90 € | -0.02 % |
+| ETHUSD | 48.22 € | -1.41 % |
 
 ## Letzte Ausführungen
 
 | Zeit | Strategie | Symbol | Seite | Betrag | Ergebnis | Grund |
 |---|---|---|---|---|---|---|
+| 2026-12-07 13:42 | ruecksetzer | BTCUSD | Kauf | 49.03 € |  | RSI 23 (überverkauft), Kurs nahe Trend-EMA100 |
+| 2026-12-07 13:42 | ruecksetzer | AVAXUSD | Kauf | 48.92 € |  | RSI 22 (überverkauft), Kurs nahe Trend-EMA100 |
 | 2026-12-07 11:55 | ruecksetzer | ETHUSD | Kauf | 49.03 € |  | RSI 29 (überverkauft), Kurs nahe Trend-EMA100 |
 | 2026-12-07 11:55 | momentum | BTCUSD | Verkauf | 49.83 € | -1.07 € | Haltedauer 9 h erreicht (+2.0 %) |
 | 2026-12-07 10:46 | momentum | ETHUSD | Verkauf | 50.78 € | -0.19 € | Gewinnziel bei 4.2 % |
@@ -42,5 +46,3 @@ Offene Positionen:
 | 2026-12-03 20:24 | ruecksetzer | BTCUSD | Kauf | 49.04 € |  | RSI 27 (überverkauft), Kurs nahe Trend-EMA100 |
 | 2026-12-03 11:56 | ruecksetzer | LINKUSD | Verkauf | 47.16 € | -3.77 € | Stop-Loss bei -3.4 % |
 | 2026-12-03 06:59 | ruecksetzer | LINKUSD | Kauf | 49.05 € |  | RSI 20 (überverkauft), Kurs nahe Trend-EMA100 |
-| 2026-12-03 06:59 | ruecksetzer | SOLUSD | Verkauf | 46.62 € | -4.26 € | Stop-Loss bei -4.4 % |
-| 2026-12-03 04:47 | ruecksetzer | AVAXUSD | Verkauf | 49.05 € | -2.05 € | RSI 55 erholt (-0.7 %) |

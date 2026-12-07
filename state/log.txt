@@ -669,3 +669,7 @@
 2026-12-07 11:55:24 [ruecksetzer] Durchlauf fertig: Wert 418.71 € (Start 500 €), 0 offene Position(en), 1 Aktion(en), US-Börse zu – nur Krypto
 2026-12-07 12:45:56 [momentum] Durchlauf fertig: Wert 485.38 € (Start 500 €), 0 offene Position(en), 0 Aktion(en), US-Börse zu – nur Krypto
 2026-12-07 12:45:58 [ruecksetzer] Durchlauf fertig: Wert 417.55 € (Start 500 €), 1 offene Position(en), 0 Aktion(en), US-Börse zu – nur Krypto
+2026-12-07 13:42:07 [momentum] Durchlauf fertig: Wert 485.38 € (Start 500 €), 0 offene Position(en), 0 Aktion(en), US-Börse zu – nur Krypto
+2026-12-07 13:42:08 [ruecksetzer] Kauf AVAX/USD: RSI 22 (überverkauft), Kurs nahe Trend-EMA100
+2026-12-07 13:42:08 [ruecksetzer] Kauf BTC/USD: RSI 23 (überverkauft), Kurs nahe Trend-EMA100
+2026-12-07 13:42:08 [ruecksetzer] Durchlauf fertig: Wert 416.90 € (Start 500 €), 1 offene Position(en), 2 Aktion(en), US-Börse zu – nur Krypto
