@@ -87,3 +87,6 @@ zeit,strategie,symbol,seite,menge,preis_usd,betrag_eur,gebuehr_eur,ergebnis_eur,
 2026-12-04 19:57,ruecksetzer,BTCUSD,Verkauf,0.00108366,48956.5000,47.79,1.00,-3.14,Stop-Loss bei -2.2 %
 2026-12-07 03:05,momentum,BTCUSD,Kauf,0.00116425,46744.0300,49.03,1.00,,"Ausbruch über 60-Min-Hoch 46609.33, Volumen 6.9x"
 2026-12-07 03:05,momentum,ETHUSD,Kauf,0.037559,1449.5570,49.05,1.00,,"Ausbruch über 60-Min-Hoch 1446.24, Volumen 2.7x"
+2026-12-07 10:46,momentum,ETHUSD,Verkauf,0.0374651,1504.4200,50.78,1.00,-0.19,Gewinnziel bei 4.2 %
+2026-12-07 11:55,momentum,BTCUSD,Verkauf,0.00116134,47627.7122,49.83,1.00,-1.07,Haltedauer 9 h erreicht (+2.0 %)
+2026-12-07 11:55,ruecksetzer,ETHUSD,Kauf,0.0366533,1484.7100,49.03,1.00,,"RSI 29 (überverkauft), Kurs nahe Trend-EMA100"
