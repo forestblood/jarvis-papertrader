@@ -3,7 +3,7 @@ type: topic
 tags: [finanzen, trading]
 ---
 
-# Probehandel – Stand 2026-12-08 16:00
+# Probehandel – Stand 2026-12-08 16:57
 
 Simulation mit virtuellem Geld bei Alpaca (Paper Trading), kein echtes Geld. Jede Order kostet hier wie bei Trade Republic 1 €.
 
@@ -17,20 +17,20 @@ Simulation mit virtuellem Geld bei Alpaca (Paper Trading), kein echtes Geld. Jed
 
 | Startkapital | Wert jetzt | Rendite | Trades | Gewinnquote | Gebühren |
 |---|---|---|---|---|---|
-| 500 € | 409.31 € | -18.14 % | 41 | 0.0 % | 85.00 € |
+| 500 € | 406.58 € | -18.68 % | 42 | 0.0 % | 86.00 € |
 
 Offene Positionen:
 
 | Symbol | Wert | Ergebnis |
 |---|---|---|
-| AVAXUSD | 48.99 € | +0.38 % |
-| BTCUSD | 48.91 € | -0.01 % |
-| MSTR | 49.97 € | -0.05 % |
+| AVAXUSD | 48.70 € | -0.23 % |
+| BTCUSD | 48.69 € | -0.45 % |
 
 ## Letzte Ausführungen
 
 | Zeit | Strategie | Symbol | Seite | Betrag | Ergebnis | Grund |
 |---|---|---|---|---|---|---|
+| 2026-12-08 16:57 | ruecksetzer | MSTR | Verkauf | 48.76 € | -3.24 € | Stop-Loss bei -2.4 % |
 | 2026-12-08 16:00 | ruecksetzer | AVAXUSD | Kauf | 48.93 € |  | RSI 22 (überverkauft), Kurs nahe Trend-EMA100 |
 | 2026-12-08 16:00 | ruecksetzer | BTCUSD | Kauf | 49.03 € |  | RSI 20 (überverkauft), Kurs nahe Trend-EMA100 |
 | 2026-12-08 16:00 | ruecksetzer | MSTR | Kauf | 49.99 € |  | RSI 29 (überverkauft), Kurs nahe Trend-EMA100 |
@@ -45,4 +45,3 @@ Offene Positionen:
 | 2026-12-07 03:05 | momentum | ETHUSD | Kauf | 49.05 € |  | Ausbruch über 60-Min-Hoch 1446.24, Volumen 2.7x |
 | 2026-12-07 03:05 | momentum | BTCUSD | Kauf | 49.03 € |  | Ausbruch über 60-Min-Hoch 46609.33, Volumen 6.9x |
 | 2026-12-04 19:57 | ruecksetzer | BTCUSD | Verkauf | 47.79 € | -3.14 € | Stop-Loss bei -2.2 % |
-| 2026-12-04 18:59 | ruecksetzer | BTCUSD | Kauf | 49.03 € |  | RSI 26 (überverkauft), Kurs nahe Trend-EMA100 |

@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-08 16:00",
+ "stand": "2026-12-08 16:57",
  "hinweis": "Probehandel bei Alpaca (Paper). Kein echtes Geld. Gebühren wie Trade Republic simuliert (1 € je Order).",
  "strategien": {
   "momentum": {
@@ -26,13 +26,13 @@
   },
   "ruecksetzer": {
    "start_eur": 500,
-   "wert_eur": 409.31,
-   "rendite_prozent": -18.14,
-   "bargeld_eur": 261.44,
-   "gebuehren_eur": 85.0,
-   "trades_abgeschlossen": 41,
+   "wert_eur": 406.58,
+   "rendite_prozent": -18.68,
+   "bargeld_eur": 309.2,
+   "gebuehren_eur": 86.0,
+   "trades_abgeschlossen": 42,
    "gewinnquote_prozent": 0.0,
-   "ergebnis_heute_eur": 0,
+   "ergebnis_heute_eur": -3.24,
    "bester_trade_eur": -0.0,
    "schlechtester_trade_eur": -4.26,
    "positionen": [
@@ -41,27 +41,18 @@
      "menge": 9.577169552,
      "seit": "2026-12-08T15:00:28.127661+00:00",
      "einstand_usd": 5.6568,
-     "kurs_usd": 5.678,
-     "wert_eur": 48.99,
-     "ergebnis_prozent": 0.38
+     "kurs_usd": 5.6439,
+     "wert_eur": 48.7,
+     "ergebnis_prozent": -0.23
     },
     {
      "symbol": "BTCUSD",
      "menge": 0.001162196,
      "seit": "2026-12-08T15:00:28.127661+00:00",
      "einstand_usd": 46710.97,
-     "kurs_usd": 46708.71,
-     "wert_eur": 48.91,
-     "ergebnis_prozent": -0.01
-    },
-    {
-     "symbol": "MSTR",
-     "menge": 0.875899734,
-     "seit": "2026-12-08T15:00:28.127661+00:00",
-     "einstand_usd": 63.352,
-     "kurs_usd": 63.3225,
-     "wert_eur": 49.97,
-     "ergebnis_prozent": -0.05
+     "kurs_usd": 46500.0,
+     "wert_eur": 48.69,
+     "ergebnis_prozent": -0.45
     }
    ],
    "gesperrt": null,

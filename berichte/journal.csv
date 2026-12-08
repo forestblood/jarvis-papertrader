@@ -98,3 +98,4 @@ zeit,strategie,symbol,seite,menge,preis_usd,betrag_eur,gebuehr_eur,ergebnis_eur,
 2026-12-08 16:00,ruecksetzer,MSTR,Kauf,0.8759,63.3520,49.99,1.00,,"RSI 29 (überverkauft), Kurs nahe Trend-EMA100"
 2026-12-08 16:00,ruecksetzer,BTCUSD,Kauf,0.00116511,46710.9700,49.03,1.00,,"RSI 20 (überverkauft), Kurs nahe Trend-EMA100"
 2026-12-08 16:00,ruecksetzer,AVAXUSD,Kauf,9.60117,5.6568,48.93,1.00,,"RSI 22 (überverkauft), Kurs nahe Trend-EMA100"
+2026-12-08 16:57,ruecksetzer,MSTR,Verkauf,0.8759,61.7860,48.76,1.00,-3.24,Stop-Loss bei -2.4 %
