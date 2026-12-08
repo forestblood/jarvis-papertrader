@@ -738,3 +738,5 @@
 2026-12-08 19:40:19 [ruecksetzer] Verkauf AVAX/USD: RSI 67 erholt (+0.7 %)
 2026-12-08 19:40:19 [ruecksetzer] Verkauf BTC/USD: RSI 70 erholt (+1.7 %)
 2026-12-08 19:40:19 [ruecksetzer] Durchlauf fertig: Wert 408.10 € (Start 500 €), 2 offene Position(en), 2 Aktion(en)
+2026-12-08 20:44:03 [momentum] Durchlauf fertig: Wert 485.38 € (Start 500 €), 0 offene Position(en), 0 Aktion(en)
+2026-12-08 20:44:04 [ruecksetzer] Durchlauf fertig: Wert 406.44 € (Start 500 €), 0 offene Position(en), 0 Aktion(en)
