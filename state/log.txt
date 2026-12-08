@@ -730,3 +730,5 @@
 2026-12-08 16:57:48 [momentum] Durchlauf fertig: Wert 485.38 € (Start 500 €), 0 offene Position(en), 0 Aktion(en)
 2026-12-08 16:57:49 [ruecksetzer] Verkauf MSTR: Stop-Loss bei -2.4 %
 2026-12-08 16:57:49 [ruecksetzer] Durchlauf fertig: Wert 407.59 € (Start 500 €), 3 offene Position(en), 1 Aktion(en)
+2026-12-08 17:59:07 [momentum] Durchlauf fertig: Wert 485.38 € (Start 500 €), 0 offene Position(en), 0 Aktion(en)
+2026-12-08 17:59:08 [ruecksetzer] Durchlauf fertig: Wert 406.36 € (Start 500 €), 2 offene Position(en), 0 Aktion(en)
