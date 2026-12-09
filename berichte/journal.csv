@@ -108,3 +108,4 @@ zeit,strategie,symbol,seite,menge,preis_usd,betrag_eur,gebuehr_eur,ergebnis_eur,
 2026-12-09 06:35,ruecksetzer,DOGEUSD,Verkauf,1126.99,0.0482,48.96,1.00,-2.16,RSI 59 erholt (-0.1 %)
 2026-12-09 06:36,ruecksetzer,LINKUSD,Verkauf,7.55193,7.1665,48.76,1.00,-2.24,RSI 56 erholt (-0.3 %)
 2026-12-09 18:28,ruecksetzer,DOGEUSD,Kauf,1102.57,0.0493,49.01,1.00,,"RSI 28 (überverkauft), Kurs nahe Trend-EMA100"
+2026-12-09 21:53,ruecksetzer,DOGEUSD,Verkauf,1099.81,0.0488,48.34,1.00,-2.53,Stop-Loss bei -2.4 %
