@@ -3,7 +3,7 @@ type: topic
 tags: [finanzen, trading]
 ---
 
-# Probehandel – Stand 2026-12-09 02:45
+# Probehandel – Stand 2026-12-09 03:51
 
 Simulation mit virtuellem Geld bei Alpaca (Paper Trading), kein echtes Geld. Jede Order kostet hier wie bei Trade Republic 1 €.
 
@@ -17,12 +17,23 @@ Simulation mit virtuellem Geld bei Alpaca (Paper Trading), kein echtes Geld. Jed
 
 | Startkapital | Wert jetzt | Rendite | Trades | Gewinnquote | Gebühren |
 |---|---|---|---|---|---|
-| 500 € | 406.44 € | -18.71 % | 44 | 0.0 % | 88.00 € |
+| 500 € | 403.83 € | -19.23 % | 44 | 0.0 % | 91.00 € |
+
+Offene Positionen:
+
+| Symbol | Wert | Ergebnis |
+|---|---|---|
+| AVAXUSD | 48.95 € | +0.28 % |
+| DOGEUSD | 48.85 € | -0.14 % |
+| LINKUSD | 49.63 € | +1.41 % |
 
 ## Letzte Ausführungen
 
 | Zeit | Strategie | Symbol | Seite | Betrag | Ergebnis | Grund |
 |---|---|---|---|---|---|---|
+| 2026-12-09 03:51 | ruecksetzer | LINKUSD | Kauf | 49.06 € |  | RSI 28 (überverkauft), Kurs nahe Trend-EMA100 |
+| 2026-12-09 03:51 | ruecksetzer | DOGEUSD | Kauf | 49.04 € |  | RSI 28 (überverkauft), Kurs nahe Trend-EMA100 |
+| 2026-12-09 03:51 | ruecksetzer | AVAXUSD | Kauf | 48.94 € |  | RSI 29 (überverkauft), Kurs nahe Trend-EMA100 |
 | 2026-12-08 19:40 | ruecksetzer | BTCUSD | Verkauf | 49.76 € | -1.15 € | RSI 70 erholt (+1.7 %) |
 | 2026-12-08 19:40 | ruecksetzer | AVAXUSD | Verkauf | 49.48 € | -1.33 € | RSI 67 erholt (+0.7 %) |
 | 2026-12-08 16:57 | ruecksetzer | MSTR | Verkauf | 48.76 € | -3.24 € | Stop-Loss bei -2.4 % |
@@ -35,6 +46,3 @@ Simulation mit virtuellem Geld bei Alpaca (Paper Trading), kein echtes Geld. Jed
 | 2026-12-07 13:42 | ruecksetzer | BTCUSD | Kauf | 49.03 € |  | RSI 23 (überverkauft), Kurs nahe Trend-EMA100 |
 | 2026-12-07 13:42 | ruecksetzer | AVAXUSD | Kauf | 48.92 € |  | RSI 22 (überverkauft), Kurs nahe Trend-EMA100 |
 | 2026-12-07 11:55 | ruecksetzer | ETHUSD | Kauf | 49.03 € |  | RSI 29 (überverkauft), Kurs nahe Trend-EMA100 |
-| 2026-12-07 11:55 | momentum | BTCUSD | Verkauf | 49.83 € | -1.07 € | Haltedauer 9 h erreicht (+2.0 %) |
-| 2026-12-07 10:46 | momentum | ETHUSD | Verkauf | 50.78 € | -0.19 € | Gewinnziel bei 4.2 % |
-| 2026-12-07 03:05 | momentum | ETHUSD | Kauf | 49.05 € |  | Ausbruch über 60-Min-Hoch 1446.24, Volumen 2.7x |
