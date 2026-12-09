@@ -3,7 +3,7 @@ type: topic
 tags: [finanzen, trading]
 ---
 
-# Probehandel – Stand 2026-12-09 05:06
+# Probehandel – Stand 2026-12-09 06:35
 
 Simulation mit virtuellem Geld bei Alpaca (Paper Trading), kein echtes Geld. Jede Order kostet hier wie bei Trade Republic 1 €.
 
@@ -17,20 +17,15 @@ Simulation mit virtuellem Geld bei Alpaca (Paper Trading), kein echtes Geld. Jed
 
 | Startkapital | Wert jetzt | Rendite | Trades | Gewinnquote | Gebühren |
 |---|---|---|---|---|---|
-| 500 € | 402.66 € | -19.47 % | 44 | 0.0 % | 91.00 € |
-
-Offene Positionen:
-
-| Symbol | Wert | Ergebnis |
-|---|---|---|
-| AVAXUSD | 48.95 € | +0.28 % |
-| DOGEUSD | 48.85 € | -0.14 % |
-| LINKUSD | 48.45 € | -0.99 % |
+| 500 € | 400.06 € | -19.99 % | 47 | 0.0 % | 94.00 € |
 
 ## Letzte Ausführungen
 
 | Zeit | Strategie | Symbol | Seite | Betrag | Ergebnis | Grund |
 |---|---|---|---|---|---|---|
+| 2026-12-09 06:36 | ruecksetzer | LINKUSD | Verkauf | 48.76 € | -2.24 € | RSI 56 erholt (-0.3 %) |
+| 2026-12-09 06:35 | ruecksetzer | DOGEUSD | Verkauf | 48.96 € | -2.16 € | RSI 59 erholt (-0.1 %) |
+| 2026-12-09 06:35 | ruecksetzer | AVAXUSD | Verkauf | 48.94 € | -1.88 € | RSI 59 erholt (+0.8 %) |
 | 2026-12-09 03:51 | ruecksetzer | LINKUSD | Kauf | 49.06 € |  | RSI 28 (überverkauft), Kurs nahe Trend-EMA100 |
 | 2026-12-09 03:51 | ruecksetzer | DOGEUSD | Kauf | 49.04 € |  | RSI 28 (überverkauft), Kurs nahe Trend-EMA100 |
 | 2026-12-09 03:51 | ruecksetzer | AVAXUSD | Kauf | 48.94 € |  | RSI 29 (überverkauft), Kurs nahe Trend-EMA100 |
@@ -43,6 +38,3 @@ Offene Positionen:
 | 2026-12-07 17:06 | ruecksetzer | BTCUSD | Verkauf | 49.85 € | -1.11 € | RSI 62 erholt (+2.0 %) |
 | 2026-12-07 17:06 | ruecksetzer | AVAXUSD | Verkauf | 48.87 € | -2.08 € | RSI 56 erholt (-0.4 %) |
 | 2026-12-07 16:02 | ruecksetzer | ETHUSD | Verkauf | 47.93 € | -3.01 € | Stop-Loss bei -2.5 % |
-| 2026-12-07 13:42 | ruecksetzer | BTCUSD | Kauf | 49.03 € |  | RSI 23 (überverkauft), Kurs nahe Trend-EMA100 |
-| 2026-12-07 13:42 | ruecksetzer | AVAXUSD | Kauf | 48.92 € |  | RSI 22 (überverkauft), Kurs nahe Trend-EMA100 |
-| 2026-12-07 11:55 | ruecksetzer | ETHUSD | Kauf | 49.03 € |  | RSI 29 (überverkauft), Kurs nahe Trend-EMA100 |
