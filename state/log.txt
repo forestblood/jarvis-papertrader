@@ -779,3 +779,5 @@
 2026-12-09 18:28:07 [momentum] Durchlauf fertig: Wert 485.38 € (Start 500 €), 0 offene Position(en), 0 Aktion(en)
 2026-12-09 18:28:09 [ruecksetzer] Kauf DOGE/USD: RSI 28 (überverkauft), Kurs nahe Trend-EMA100
 2026-12-09 18:28:09 [ruecksetzer] Durchlauf fertig: Wert 400.06 € (Start 500 €), 0 offene Position(en), 1 Aktion(en)
+2026-12-09 19:38:05 [momentum] Durchlauf fertig: Wert 485.38 € (Start 500 €), 0 offene Position(en), 0 Aktion(en)
+2026-12-09 19:38:06 [ruecksetzer] Durchlauf fertig: Wert 398.94 € (Start 500 €), 1 offene Position(en), 0 Aktion(en)
