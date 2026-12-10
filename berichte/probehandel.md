@@ -3,7 +3,7 @@ type: topic
 tags: [finanzen, trading]
 ---
 
-# Probehandel – Stand 2026-12-10 19:00
+# Probehandel – Stand 2026-12-10 20:15
 
 Simulation mit virtuellem Geld bei Alpaca (Paper Trading), kein echtes Geld. Jede Order kostet hier wie bei Trade Republic 1 €.
 
@@ -11,30 +11,32 @@ Simulation mit virtuellem Geld bei Alpaca (Paper Trading), kein echtes Geld. Jed
 
 | Startkapital | Wert jetzt | Rendite | Trades | Gewinnquote | Gebühren |
 |---|---|---|---|---|---|
-| 500 € | 483.83 € | -3.23 % | 7 | 0.0 % | 15.00 € |
+| 500 € | 483.76 € | -3.25 % | 7 | 0.0 % | 15.00 € |
 
 Offene Positionen:
 
 | Symbol | Wert | Ergebnis |
 |---|---|---|
-| ETHUSD | 48.47 € | -0.89 % |
+| ETHUSD | 48.41 € | -1.02 % |
 
 ## Rücksetzer kaufen
 
 | Startkapital | Wert jetzt | Rendite | Trades | Gewinnquote | Gebühren |
 |---|---|---|---|---|---|
-| 500 € | 391.76 € | -21.65 % | 50 | 0.0 % | 101.00 € |
+| 500 € | 390.79 € | -21.84 % | 50 | 0.0 % | 102.00 € |
 
 Offene Positionen:
 
 | Symbol | Wert | Ergebnis |
 |---|---|---|
-| NVDA | 49.99 € | +0.00 % |
+| NVDA | 50.02 € | +0.05 % |
+| PLTR | 49.99 € | +0.00 % |
 
 ## Letzte Ausführungen
 
 | Zeit | Strategie | Symbol | Seite | Betrag | Ergebnis | Grund |
 |---|---|---|---|---|---|---|
+| 2026-12-10 20:15 | ruecksetzer | PLTR | Kauf | 49.99 € |  | RSI 29 (überverkauft), Kurs nahe Trend-EMA100 |
 | 2026-12-10 19:00 | ruecksetzer | NVDA | Kauf | 49.99 € |  | RSI 30 (überverkauft), Kurs nahe Trend-EMA100 |
 | 2026-12-10 14:04 | momentum | ETHUSD | Kauf | 49.03 € |  | Ausbruch über 60-Min-Hoch 1477.98, Volumen 3.0x |
 | 2026-12-10 08:58 | ruecksetzer | DOGEUSD | Verkauf | 48.98 € | -1.92 € | RSI 58 erholt (-1.4 %) |
@@ -49,4 +51,3 @@ Offene Positionen:
 | 2026-12-09 03:51 | ruecksetzer | LINKUSD | Kauf | 49.06 € |  | RSI 28 (überverkauft), Kurs nahe Trend-EMA100 |
 | 2026-12-09 03:51 | ruecksetzer | DOGEUSD | Kauf | 49.04 € |  | RSI 28 (überverkauft), Kurs nahe Trend-EMA100 |
 | 2026-12-09 03:51 | ruecksetzer | AVAXUSD | Kauf | 48.94 € |  | RSI 29 (überverkauft), Kurs nahe Trend-EMA100 |
-| 2026-12-08 19:40 | ruecksetzer | BTCUSD | Verkauf | 49.76 € | -1.15 € | RSI 70 erholt (+1.7 %) |
