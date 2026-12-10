@@ -1,29 +1,19 @@
 {
- "stand": "2026-12-10 21:38",
+ "stand": "2026-12-10 22:56",
  "hinweis": "Probehandel bei Alpaca (Paper). Kein echtes Geld. Gebühren wie Trade Republic simuliert (1 € je Order).",
  "strategien": {
   "momentum": {
    "start_eur": 500,
-   "wert_eur": 483.89,
-   "rendite_prozent": -3.22,
-   "bargeld_eur": 435.35,
-   "gebuehren_eur": 15.0,
-   "trades_abgeschlossen": 7,
+   "wert_eur": 482.42,
+   "rendite_prozent": -3.52,
+   "bargeld_eur": 482.42,
+   "gebuehren_eur": 16.0,
+   "trades_abgeschlossen": 8,
    "gewinnquote_prozent": 0.0,
-   "ergebnis_heute_eur": 0,
+   "ergebnis_heute_eur": -2.83,
    "bester_trade_eur": -0.19,
    "schlechtester_trade_eur": -3.28,
-   "positionen": [
-    {
-     "symbol": "ETHUSD",
-     "menge": 0.036598853,
-     "seit": "2026-12-10T13:04:35.993173+00:00",
-     "einstand_usd": 1483.2,
-     "kurs_usd": 1472.2,
-     "wert_eur": 48.54,
-     "ergebnis_prozent": -0.74
-    }
-   ],
+   "positionen": [],
    "gesperrt": null,
    "name": "Momentum / Ausbruch",
    "regeln": {
@@ -36,8 +26,8 @@
   },
   "ruecksetzer": {
    "start_eur": 500,
-   "wert_eur": 390.88,
-   "rendite_prozent": -21.82,
+   "wert_eur": 389.98,
+   "rendite_prozent": -22.0,
    "bargeld_eur": 290.78,
    "gebuehren_eur": 102.0,
    "trades_abgeschlossen": 50,
@@ -51,18 +41,18 @@
      "menge": 0.439984776,
      "seit": "2026-12-10T18:00:22.459882+00:00",
      "einstand_usd": 126.118,
-     "kurs_usd": 126.73,
-     "wert_eur": 50.23,
-     "ergebnis_prozent": 0.48
+     "kurs_usd": 125.55,
+     "wert_eur": 49.77,
+     "ergebnis_prozent": -0.45
     },
     {
      "symbol": "PLTR",
      "menge": 0.304833163,
      "seit": "2026-12-10T19:15:12.835413+00:00",
      "einstand_usd": 182.034,
-     "kurs_usd": 181.59,
-     "wert_eur": 49.87,
-     "ergebnis_prozent": -0.24
+     "kurs_usd": 180.0,
+     "wert_eur": 49.43,
+     "ergebnis_prozent": -1.12
     }
    ],
    "gesperrt": null,
