@@ -3,7 +3,7 @@ type: topic
 tags: [finanzen, trading]
 ---
 
-# Probehandel – Stand 2026-12-10 20:15
+# Probehandel – Stand 2026-12-10 21:38
 
 Simulation mit virtuellem Geld bei Alpaca (Paper Trading), kein echtes Geld. Jede Order kostet hier wie bei Trade Republic 1 €.
 
@@ -11,26 +11,26 @@ Simulation mit virtuellem Geld bei Alpaca (Paper Trading), kein echtes Geld. Jed
 
 | Startkapital | Wert jetzt | Rendite | Trades | Gewinnquote | Gebühren |
 |---|---|---|---|---|---|
-| 500 € | 483.76 € | -3.25 % | 7 | 0.0 % | 15.00 € |
+| 500 € | 483.89 € | -3.22 % | 7 | 0.0 % | 15.00 € |
 
 Offene Positionen:
 
 | Symbol | Wert | Ergebnis |
 |---|---|---|
-| ETHUSD | 48.41 € | -1.02 % |
+| ETHUSD | 48.54 € | -0.74 % |
 
 ## Rücksetzer kaufen
 
 | Startkapital | Wert jetzt | Rendite | Trades | Gewinnquote | Gebühren |
 |---|---|---|---|---|---|
-| 500 € | 390.79 € | -21.84 % | 50 | 0.0 % | 102.00 € |
+| 500 € | 390.88 € | -21.82 % | 50 | 0.0 % | 102.00 € |
 
 Offene Positionen:
 
 | Symbol | Wert | Ergebnis |
 |---|---|---|
-| NVDA | 50.02 € | +0.05 % |
-| PLTR | 49.99 € | +0.00 % |
+| NVDA | 50.23 € | +0.48 % |
+| PLTR | 49.87 € | -0.24 % |
 
 ## Letzte Ausführungen
 
