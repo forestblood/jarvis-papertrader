@@ -3,7 +3,7 @@ type: topic
 tags: [finanzen, trading]
 ---
 
-# Probehandel – Stand 2026-12-10 17:29
+# Probehandel – Stand 2026-12-10 19:00
 
 Simulation mit virtuellem Geld bei Alpaca (Paper Trading), kein echtes Geld. Jede Order kostet hier wie bei Trade Republic 1 €.
 
@@ -11,24 +11,31 @@ Simulation mit virtuellem Geld bei Alpaca (Paper Trading), kein echtes Geld. Jed
 
 | Startkapital | Wert jetzt | Rendite | Trades | Gewinnquote | Gebühren |
 |---|---|---|---|---|---|
-| 500 € | 483.72 € | -3.26 % | 7 | 0.0 % | 15.00 € |
+| 500 € | 483.83 € | -3.23 % | 7 | 0.0 % | 15.00 € |
 
 Offene Positionen:
 
 | Symbol | Wert | Ergebnis |
 |---|---|---|
-| ETHUSD | 48.37 € | -1.09 % |
+| ETHUSD | 48.47 € | -0.89 % |
 
 ## Rücksetzer kaufen
 
 | Startkapital | Wert jetzt | Rendite | Trades | Gewinnquote | Gebühren |
 |---|---|---|---|---|---|
-| 500 € | 392.76 € | -21.45 % | 50 | 0.0 % | 100.00 € |
+| 500 € | 391.76 € | -21.65 % | 50 | 0.0 % | 101.00 € |
+
+Offene Positionen:
+
+| Symbol | Wert | Ergebnis |
+|---|---|---|
+| NVDA | 49.99 € | +0.00 % |
 
 ## Letzte Ausführungen
 
 | Zeit | Strategie | Symbol | Seite | Betrag | Ergebnis | Grund |
 |---|---|---|---|---|---|---|
+| 2026-12-10 19:00 | ruecksetzer | NVDA | Kauf | 49.99 € |  | RSI 30 (überverkauft), Kurs nahe Trend-EMA100 |
 | 2026-12-10 14:04 | momentum | ETHUSD | Kauf | 49.03 € |  | Ausbruch über 60-Min-Hoch 1477.98, Volumen 3.0x |
 | 2026-12-10 08:58 | ruecksetzer | DOGEUSD | Verkauf | 48.98 € | -1.92 € | RSI 58 erholt (-1.4 %) |
 | 2026-12-10 07:07 | ruecksetzer | SOLUSD | Verkauf | 48.44 € | -2.52 € | RSI 55 erholt (-0.9 %) |
@@ -43,4 +50,3 @@ Offene Positionen:
 | 2026-12-09 03:51 | ruecksetzer | DOGEUSD | Kauf | 49.04 € |  | RSI 28 (überverkauft), Kurs nahe Trend-EMA100 |
 | 2026-12-09 03:51 | ruecksetzer | AVAXUSD | Kauf | 48.94 € |  | RSI 29 (überverkauft), Kurs nahe Trend-EMA100 |
 | 2026-12-08 19:40 | ruecksetzer | BTCUSD | Verkauf | 49.76 € | -1.15 € | RSI 70 erholt (+1.7 %) |
-| 2026-12-08 19:40 | ruecksetzer | AVAXUSD | Verkauf | 49.48 € | -1.33 € | RSI 67 erholt (+0.7 %) |

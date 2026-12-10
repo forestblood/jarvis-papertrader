@@ -1,11 +1,11 @@
 {
- "stand": "2026-12-10 17:29",
+ "stand": "2026-12-10 19:00",
  "hinweis": "Probehandel bei Alpaca (Paper). Kein echtes Geld. Gebühren wie Trade Republic simuliert (1 € je Order).",
  "strategien": {
   "momentum": {
    "start_eur": 500,
-   "wert_eur": 483.72,
-   "rendite_prozent": -3.26,
+   "wert_eur": 483.83,
+   "rendite_prozent": -3.23,
    "bargeld_eur": 435.35,
    "gebuehren_eur": 15.0,
    "trades_abgeschlossen": 7,
@@ -19,9 +19,9 @@
      "menge": 0.036598853,
      "seit": "2026-12-10T13:04:35.993173+00:00",
      "einstand_usd": 1483.2,
-     "kurs_usd": 1466.97,
-     "wert_eur": 48.37,
-     "ergebnis_prozent": -1.09
+     "kurs_usd": 1470.078,
+     "wert_eur": 48.47,
+     "ergebnis_prozent": -0.89
     }
    ],
    "gesperrt": null,
@@ -36,16 +36,26 @@
   },
   "ruecksetzer": {
    "start_eur": 500,
-   "wert_eur": 392.76,
-   "rendite_prozent": -21.45,
-   "bargeld_eur": 392.76,
-   "gebuehren_eur": 100.0,
+   "wert_eur": 391.76,
+   "rendite_prozent": -21.65,
+   "bargeld_eur": 341.77,
+   "gebuehren_eur": 101.0,
    "trades_abgeschlossen": 50,
    "gewinnquote_prozent": 0.0,
    "ergebnis_heute_eur": -4.44,
    "bester_trade_eur": -0.0,
    "schlechtester_trade_eur": -4.26,
-   "positionen": [],
+   "positionen": [
+    {
+     "symbol": "NVDA",
+     "menge": 0.439984776,
+     "seit": "2026-12-10T18:00:22.459882+00:00",
+     "einstand_usd": 126.118,
+     "kurs_usd": 126.1194,
+     "wert_eur": 49.99,
+     "ergebnis_prozent": 0.0
+    }
+   ],
    "gesperrt": null,
    "name": "Rücksetzer kaufen",
    "regeln": {
