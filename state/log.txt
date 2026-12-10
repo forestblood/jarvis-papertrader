@@ -792,3 +792,7 @@
 2026-12-09 23:53:10 [ruecksetzer] Durchlauf fertig: Wert 397.39 € (Start 500 €), 0 offene Position(en), 0 Aktion(en), US-Börse zu – nur Krypto
 2026-12-10 00:47:04 [momentum] Durchlauf fertig: Wert 485.38 € (Start 500 €), 0 offene Position(en), 0 Aktion(en), US-Börse zu – nur Krypto
 2026-12-10 00:47:04 [ruecksetzer] Durchlauf fertig: Wert 397.39 € (Start 500 €), 0 offene Position(en), 0 Aktion(en), US-Börse zu – nur Krypto
+2026-12-10 01:53:00 [momentum] Durchlauf fertig: Wert 485.38 € (Start 500 €), 0 offene Position(en), 0 Aktion(en), US-Börse zu – nur Krypto
+2026-12-10 01:53:01 [ruecksetzer] Kauf DOGE/USD: RSI 30 (überverkauft), Kurs nahe Trend-EMA100
+2026-12-10 01:53:01 [ruecksetzer] Kauf SOL/USD: RSI 27 (überverkauft), Kurs nahe Trend-EMA100
+2026-12-10 01:53:01 [ruecksetzer] Durchlauf fertig: Wert 397.39 € (Start 500 €), 0 offene Position(en), 2 Aktion(en), US-Börse zu – nur Krypto
