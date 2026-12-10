@@ -3,7 +3,7 @@ type: topic
 tags: [finanzen, trading]
 ---
 
-# Probehandel – Stand 2026-12-10 05:21
+# Probehandel – Stand 2026-12-10 07:07
 
 Simulation mit virtuellem Geld bei Alpaca (Paper Trading), kein echtes Geld. Jede Order kostet hier wie bei Trade Republic 1 €.
 
@@ -17,19 +17,19 @@ Simulation mit virtuellem Geld bei Alpaca (Paper Trading), kein echtes Geld. Jed
 
 | Startkapital | Wert jetzt | Rendite | Trades | Gewinnquote | Gebühren |
 |---|---|---|---|---|---|
-| 500 € | 393.94 € | -21.21 % | 48 | 0.0 % | 98.00 € |
+| 500 € | 393.00 € | -21.40 % | 49 | 0.0 % | 99.00 € |
 
 Offene Positionen:
 
 | Symbol | Wert | Ergebnis |
 |---|---|---|
 | DOGEUSD | 48.22 € | -1.38 % |
-| SOLUSD | 48.38 € | -1.09 % |
 
 ## Letzte Ausführungen
 
 | Zeit | Strategie | Symbol | Seite | Betrag | Ergebnis | Grund |
 |---|---|---|---|---|---|---|
+| 2026-12-10 07:07 | ruecksetzer | SOLUSD | Verkauf | 48.44 € | -2.52 € | RSI 55 erholt (-0.9 %) |
 | 2026-12-10 01:53 | ruecksetzer | SOLUSD | Kauf | 49.03 € |  | RSI 27 (überverkauft), Kurs nahe Trend-EMA100 |
 | 2026-12-10 01:53 | ruecksetzer | DOGEUSD | Kauf | 49.02 € |  | RSI 30 (überverkauft), Kurs nahe Trend-EMA100 |
 | 2026-12-09 21:53 | ruecksetzer | DOGEUSD | Verkauf | 48.34 € | -2.53 € | Stop-Loss bei -2.4 % |
@@ -44,4 +44,3 @@ Offene Positionen:
 | 2026-12-08 19:40 | ruecksetzer | AVAXUSD | Verkauf | 49.48 € | -1.33 € | RSI 67 erholt (+0.7 %) |
 | 2026-12-08 16:57 | ruecksetzer | MSTR | Verkauf | 48.76 € | -3.24 € | Stop-Loss bei -2.4 % |
 | 2026-12-08 16:00 | ruecksetzer | AVAXUSD | Kauf | 48.93 € |  | RSI 22 (überverkauft), Kurs nahe Trend-EMA100 |
-| 2026-12-08 16:00 | ruecksetzer | BTCUSD | Kauf | 49.03 € |  | RSI 20 (überverkauft), Kurs nahe Trend-EMA100 |
