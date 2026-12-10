@@ -828,3 +828,6 @@
 2026-12-10 22:56:22 [momentum] Verkauf ETH/USD: Haltedauer 9 h erreicht (-1.7 %)
 2026-12-10 22:56:22 [momentum] Durchlauf fertig: Wert 483.42 € (Start 500 €), 1 offene Position(en), 1 Aktion(en), US-Börse zu – nur Krypto
 2026-12-10 22:56:22 [ruecksetzer] Durchlauf fertig: Wert 389.98 € (Start 500 €), 2 offene Position(en), 0 Aktion(en), US-Börse zu – nur Krypto
+2026-12-11 00:02:07 [momentum] Durchlauf fertig: Wert 482.42 € (Start 500 €), 0 offene Position(en), 0 Aktion(en), US-Börse zu – nur Krypto
+2026-12-11 00:02:08 [ruecksetzer] Kauf AVAX/USD: RSI 23 (überverkauft), Kurs nahe Trend-EMA100
+2026-12-11 00:02:08 [ruecksetzer] Durchlauf fertig: Wert 389.75 € (Start 500 €), 2 offene Position(en), 1 Aktion(en), US-Börse zu – nur Krypto
