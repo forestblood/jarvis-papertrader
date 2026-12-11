@@ -854,3 +854,6 @@
 2026-12-11 15:46:17 [ruecksetzer] Verkauf PLTR: Stop-Loss bei -3.8 %
 2026-12-11 15:46:17 [ruecksetzer] Kauf AVAX/USD: RSI 27 (überverkauft), Kurs nahe Trend-EMA100
 2026-12-11 15:46:17 [ruecksetzer] Durchlauf fertig: Wert 386.55 € (Start 500 €), 2 offene Position(en), 2 Aktion(en)
+2026-12-11 17:14:11 [momentum] Durchlauf fertig: Wert 482.42 € (Start 500 €), 0 offene Position(en), 0 Aktion(en)
+2026-12-11 17:14:12 [ruecksetzer] Verkauf AVAX/USD: RSI 57 erholt (+0.0 %)
+2026-12-11 17:14:12 [ruecksetzer] Durchlauf fertig: Wert 384.90 € (Start 500 €), 2 offene Position(en), 1 Aktion(en)
