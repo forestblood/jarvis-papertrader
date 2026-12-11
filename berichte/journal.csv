@@ -122,3 +122,4 @@ zeit,strategie,symbol,seite,menge,preis_usd,betrag_eur,gebuehr_eur,ergebnis_eur,
 2026-12-11 15:46,ruecksetzer,PLTR,Verkauf,0.304833,175.1440,48.10,1.00,-3.89,Stop-Loss bei -3.8 %
 2026-12-11 15:46,ruecksetzer,AVAXUSD,Kauf,9.7775,5.5578,48.96,1.00,,"RSI 27 (überverkauft), Kurs nahe Trend-EMA100"
 2026-12-11 17:14,ruecksetzer,AVAXUSD,Verkauf,9.75305,5.6205,49.38,1.00,-1.45,RSI 57 erholt (+0.0 %)
+2026-12-11 18:46,ruecksetzer,NVDA,Verkauf,0.439985,126.8420,50.28,1.00,-1.71,RSI 59 erholt (+0.6 %)
