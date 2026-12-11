@@ -850,3 +850,7 @@
 2026-12-11 12:44:48 [ruecksetzer] Durchlauf fertig: Wert 389.05 € (Start 500 €), 2 offene Position(en), 0 Aktion(en), US-Börse zu – nur Krypto
 2026-12-11 14:00:37 [momentum] Durchlauf fertig: Wert 482.42 € (Start 500 €), 0 offene Position(en), 0 Aktion(en), US-Börse zu – nur Krypto
 2026-12-11 14:00:38 [ruecksetzer] Durchlauf fertig: Wert 388.04 € (Start 500 €), 2 offene Position(en), 0 Aktion(en), US-Börse zu – nur Krypto
+2026-12-11 15:46:15 [momentum] Durchlauf fertig: Wert 482.42 € (Start 500 €), 0 offene Position(en), 0 Aktion(en)
+2026-12-11 15:46:17 [ruecksetzer] Verkauf PLTR: Stop-Loss bei -3.8 %
+2026-12-11 15:46:17 [ruecksetzer] Kauf AVAX/USD: RSI 27 (überverkauft), Kurs nahe Trend-EMA100
+2026-12-11 15:46:17 [ruecksetzer] Durchlauf fertig: Wert 386.55 € (Start 500 €), 2 offene Position(en), 2 Aktion(en)

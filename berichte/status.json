@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-11 14:00",
+ "stand": "2026-12-11 15:46",
  "hinweis": "Probehandel bei Alpaca (Paper). Kein echtes Geld. Gebühren wie Trade Republic simuliert (1 € je Order).",
  "strategien": {
   "momentum": {
@@ -26,33 +26,33 @@
   },
   "ruecksetzer": {
    "start_eur": 500,
-   "wert_eur": 388.04,
-   "rendite_prozent": -22.39,
-   "bargeld_eur": 289.09,
-   "gebuehren_eur": 104.0,
-   "trades_abgeschlossen": 51,
+   "wert_eur": 385.02,
+   "rendite_prozent": -23.0,
+   "bargeld_eur": 286.23,
+   "gebuehren_eur": 106.0,
+   "trades_abgeschlossen": 52,
    "gewinnquote_prozent": 0.0,
-   "ergebnis_heute_eur": -1.58,
+   "ergebnis_heute_eur": -5.47,
    "bester_trade_eur": -0.0,
    "schlechtester_trade_eur": -4.26,
    "positionen": [
+    {
+     "symbol": "AVAXUSD",
+     "menge": 9.753052164,
+     "seit": "2026-12-11T14:46:11.741806+00:00",
+     "einstand_usd": 5.5578,
+     "kurs_usd": 5.629,
+     "wert_eur": 49.46,
+     "ergebnis_prozent": 1.28
+    },
     {
      "symbol": "NVDA",
      "menge": 0.439984776,
      "seit": "2026-12-10T18:00:22.459882+00:00",
      "einstand_usd": 126.118,
-     "kurs_usd": 125.67,
-     "wert_eur": 49.81,
-     "ergebnis_prozent": -0.36
-    },
-    {
-     "symbol": "PLTR",
-     "menge": 0.304833163,
-     "seit": "2026-12-10T19:15:12.835413+00:00",
-     "einstand_usd": 182.034,
-     "kurs_usd": 178.93,
-     "wert_eur": 49.14,
-     "ergebnis_prozent": -1.7
+     "kurs_usd": 124.46,
+     "wert_eur": 49.33,
+     "ergebnis_prozent": -1.31
     }
    ],
    "gesperrt": null,
