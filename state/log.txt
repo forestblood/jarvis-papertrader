@@ -860,3 +860,5 @@
 2026-12-11 18:46:04 [momentum] Durchlauf fertig: Wert 482.42 € (Start 500 €), 0 offene Position(en), 0 Aktion(en)
 2026-12-11 18:46:05 [ruecksetzer] Verkauf NVDA: RSI 59 erholt (+0.6 %)
 2026-12-11 18:46:05 [ruecksetzer] Durchlauf fertig: Wert 384.89 € (Start 500 €), 1 offene Position(en), 1 Aktion(en)
+2026-12-11 19:54:10 [momentum] Durchlauf fertig: Wert 482.42 € (Start 500 €), 0 offene Position(en), 0 Aktion(en)
+2026-12-11 19:54:11 [ruecksetzer] Durchlauf fertig: Wert 383.89 € (Start 500 €), 0 offene Position(en), 0 Aktion(en)
