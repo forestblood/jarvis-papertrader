@@ -836,3 +836,5 @@
 2026-12-11 02:41:26 [momentum] Durchlauf fertig: Wert 482.42 € (Start 500 €), 0 offene Position(en), 0 Aktion(en), US-Börse zu – nur Krypto
 2026-12-11 02:41:27 [ruecksetzer] Verkauf AVAX/USD: RSI 56 erholt (+1.7 %)
 2026-12-11 02:41:27 [ruecksetzer] Durchlauf fertig: Wert 388.79 € (Start 500 €), 3 offene Position(en), 1 Aktion(en), US-Börse zu – nur Krypto
+2026-12-11 04:19:36 [momentum] Durchlauf fertig: Wert 482.42 € (Start 500 €), 0 offene Position(en), 0 Aktion(en), US-Börse zu – nur Krypto
+2026-12-11 04:19:36 [ruecksetzer] Durchlauf fertig: Wert 386.89 € (Start 500 €), 2 offene Position(en), 0 Aktion(en), US-Börse zu – nur Krypto
