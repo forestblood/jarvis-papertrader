@@ -899,3 +899,5 @@
 2026-12-12 17:50:49 [momentum] Durchlauf fertig: Wert 482.42 € (Start 500 €), 0 offene Position(en), 0 Aktion(en), US-Börse zu – nur Krypto
 2026-12-12 17:50:51 [ruecksetzer] Kauf ETH/USD: RSI 28 (überverkauft), Kurs nahe Trend-EMA100
 2026-12-12 17:50:51 [ruecksetzer] Durchlauf fertig: Wert 383.89 € (Start 500 €), 0 offene Position(en), 1 Aktion(en), US-Börse zu – nur Krypto
+2026-12-12 18:48:22 [momentum] Durchlauf fertig: Wert 482.42 € (Start 500 €), 0 offene Position(en), 0 Aktion(en), US-Börse zu – nur Krypto
+2026-12-12 18:48:23 [ruecksetzer] Durchlauf fertig: Wert 382.66 € (Start 500 €), 1 offene Position(en), 0 Aktion(en), US-Börse zu – nur Krypto
