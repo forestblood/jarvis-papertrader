@@ -904,3 +904,4 @@
 2026-12-12 19:40:54 [momentum] Durchlauf fertig: Wert 482.42 € (Start 500 €), 0 offene Position(en), 0 Aktion(en), US-Börse zu – nur Krypto
 2026-12-12 19:40:55 [ruecksetzer] Kauf LINK/USD: RSI 30 (überverkauft), Kurs nahe Trend-EMA100
 2026-12-12 19:40:55 [ruecksetzer] Durchlauf fertig: Wert 382.55 € (Start 500 €), 1 offene Position(en), 1 Aktion(en), US-Börse zu – nur Krypto
+2026-12-12 20:57:42 Fehler: <urlopen error timed out>
