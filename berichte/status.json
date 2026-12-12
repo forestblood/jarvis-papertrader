@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-12 18:48",
+ "stand": "2026-12-12 19:40",
  "hinweis": "Probehandel bei Alpaca (Paper). Kein echtes Geld. Gebühren wie Trade Republic simuliert (1 € je Order).",
  "strategien": {
   "momentum": {
@@ -26,10 +26,10 @@
   },
   "ruecksetzer": {
    "start_eur": 500,
-   "wert_eur": 382.66,
-   "rendite_prozent": -23.47,
-   "bargeld_eur": 333.86,
-   "gebuehren_eur": 109.0,
+   "wert_eur": 381.48,
+   "rendite_prozent": -23.7,
+   "bargeld_eur": 283.82,
+   "gebuehren_eur": 110.0,
    "trades_abgeschlossen": 54,
    "gewinnquote_prozent": 0.0,
    "ergebnis_heute_eur": 0,
@@ -41,9 +41,18 @@
      "menge": 0.037016749,
      "seit": "2026-12-12T16:50:45.283032+00:00",
      "einstand_usd": 1466.667,
-     "kurs_usd": 1463.5,
-     "wert_eur": 48.81,
-     "ergebnis_prozent": -0.22
+     "kurs_usd": 1460.117,
+     "wert_eur": 48.69,
+     "ergebnis_prozent": -0.45
+    },
+    {
+     "symbol": "LINKUSD",
+     "menge": 7.60548895,
+     "seit": "2026-12-12T18:40:49.979367+00:00",
+     "einstand_usd": 7.14,
+     "kurs_usd": 7.148,
+     "wert_eur": 48.98,
+     "ergebnis_prozent": 0.11
     }
    ],
    "gesperrt": null,
