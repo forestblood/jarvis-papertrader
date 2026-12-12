@@ -3,7 +3,7 @@ type: topic
 tags: [finanzen, trading]
 ---
 
-# Probehandel – Stand 2026-12-12 16:53
+# Probehandel – Stand 2026-12-12 17:50
 
 Simulation mit virtuellem Geld bei Alpaca (Paper Trading), kein echtes Geld. Jede Order kostet hier wie bei Trade Republic 1 €.
 
@@ -17,12 +17,19 @@ Simulation mit virtuellem Geld bei Alpaca (Paper Trading), kein echtes Geld. Jed
 
 | Startkapital | Wert jetzt | Rendite | Trades | Gewinnquote | Gebühren |
 |---|---|---|---|---|---|
-| 500 € | 383.89 € | -23.22 % | 54 | 0.0 % | 108.00 € |
+| 500 € | 382.78 € | -23.44 % | 54 | 0.0 % | 109.00 € |
+
+Offene Positionen:
+
+| Symbol | Wert | Ergebnis |
+|---|---|---|
+| ETHUSD | 48.92 € | +0.02 % |
 
 ## Letzte Ausführungen
 
 | Zeit | Strategie | Symbol | Seite | Betrag | Ergebnis | Grund |
 |---|---|---|---|---|---|---|
+| 2026-12-12 17:50 | ruecksetzer | ETHUSD | Kauf | 49.03 € |  | RSI 28 (überverkauft), Kurs nahe Trend-EMA100 |
 | 2026-12-11 18:46 | ruecksetzer | NVDA | Verkauf | 50.28 € | -1.71 € | RSI 59 erholt (+0.6 %) |
 | 2026-12-11 17:14 | ruecksetzer | AVAXUSD | Verkauf | 49.38 € | -1.45 € | RSI 57 erholt (+0.0 %) |
 | 2026-12-11 15:46 | ruecksetzer | AVAXUSD | Kauf | 48.96 € |  | RSI 27 (überverkauft), Kurs nahe Trend-EMA100 |
@@ -37,4 +44,3 @@ Simulation mit virtuellem Geld bei Alpaca (Paper Trading), kein echtes Geld. Jed
 | 2026-12-10 07:07 | ruecksetzer | SOLUSD | Verkauf | 48.44 € | -2.52 € | RSI 55 erholt (-0.9 %) |
 | 2026-12-10 01:53 | ruecksetzer | SOLUSD | Kauf | 49.03 € |  | RSI 27 (überverkauft), Kurs nahe Trend-EMA100 |
 | 2026-12-10 01:53 | ruecksetzer | DOGEUSD | Kauf | 49.02 € |  | RSI 30 (überverkauft), Kurs nahe Trend-EMA100 |
-| 2026-12-09 21:53 | ruecksetzer | DOGEUSD | Verkauf | 48.34 € | -2.53 € | Stop-Loss bei -2.4 % |

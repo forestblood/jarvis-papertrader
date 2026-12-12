@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-12 16:53",
+ "stand": "2026-12-12 17:50",
  "hinweis": "Probehandel bei Alpaca (Paper). Kein echtes Geld. Gebühren wie Trade Republic simuliert (1 € je Order).",
  "strategien": {
   "momentum": {
@@ -26,16 +26,26 @@
   },
   "ruecksetzer": {
    "start_eur": 500,
-   "wert_eur": 383.89,
-   "rendite_prozent": -23.22,
-   "bargeld_eur": 383.89,
-   "gebuehren_eur": 108.0,
+   "wert_eur": 382.78,
+   "rendite_prozent": -23.44,
+   "bargeld_eur": 333.86,
+   "gebuehren_eur": 109.0,
    "trades_abgeschlossen": 54,
    "gewinnquote_prozent": 0.0,
    "ergebnis_heute_eur": 0,
    "bester_trade_eur": -0.0,
    "schlechtester_trade_eur": -4.26,
-   "positionen": [],
+   "positionen": [
+    {
+     "symbol": "ETHUSD",
+     "menge": 0.037016749,
+     "seit": "2026-12-12T16:50:45.283032+00:00",
+     "einstand_usd": 1466.667,
+     "kurs_usd": 1466.9,
+     "wert_eur": 48.92,
+     "ergebnis_prozent": 0.02
+    }
+   ],
    "gesperrt": null,
    "name": "Rücksetzer kaufen",
    "regeln": {
