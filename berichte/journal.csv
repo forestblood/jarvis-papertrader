@@ -129,3 +129,4 @@ zeit,strategie,symbol,seite,menge,preis_usd,betrag_eur,gebuehr_eur,ergebnis_eur,
 2026-12-12 22:52,ruecksetzer,LINKUSD,Verkauf,7.60549,7.1750,49.16,1.00,-1.76,RSI 58 erholt (+0.1 %)
 2026-12-13 00:44,ruecksetzer,BTCUSD,Kauf,0.00114453,47549.4700,49.03,1.00,,"RSI 30 (überverkauft), Kurs nahe Trend-EMA100"
 2026-12-13 03:30,ruecksetzer,BTCUSD,Verkauf,0.00114167,47876.7160,49.24,1.00,-1.64,RSI 64 erholt (+0.7 %)
+2026-12-13 07:18,momentum,ETHUSD,Kauf,0.0364658,1493.3790,49.06,1.00,,"Ausbruch über 60-Min-Hoch 1489.69, Volumen 17.2x"

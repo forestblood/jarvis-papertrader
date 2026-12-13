@@ -1,19 +1,29 @@
 {
- "stand": "2026-12-13 05:16",
+ "stand": "2026-12-13 07:18",
  "hinweis": "Probehandel bei Alpaca (Paper). Kein echtes Geld. Gebühren wie Trade Republic simuliert (1 € je Order).",
  "strategien": {
   "momentum": {
    "start_eur": 500,
-   "wert_eur": 482.42,
-   "rendite_prozent": -3.52,
-   "bargeld_eur": 482.42,
-   "gebuehren_eur": 16.0,
+   "wert_eur": 481.18,
+   "rendite_prozent": -3.76,
+   "bargeld_eur": 432.36,
+   "gebuehren_eur": 17.0,
    "trades_abgeschlossen": 8,
    "gewinnquote_prozent": 0.0,
    "ergebnis_heute_eur": 0,
    "bester_trade_eur": -0.19,
    "schlechtester_trade_eur": -3.28,
-   "positionen": [],
+   "positionen": [
+    {
+     "symbol": "ETHUSD",
+     "menge": 0.036374668,
+     "seit": "2026-12-13T06:18:33.941762+00:00",
+     "einstand_usd": 1493.379,
+     "kurs_usd": 1489.744,
+     "wert_eur": 48.82,
+     "ergebnis_prozent": -0.24
+    }
+   ],
    "gesperrt": null,
    "name": "Momentum / Ausbruch",
    "regeln": {
