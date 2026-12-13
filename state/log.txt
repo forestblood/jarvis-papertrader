@@ -936,3 +936,5 @@
 2026-12-13 13:10:05 [ruecksetzer] Kauf DOGE/USD: RSI 23 (überverkauft), Kurs nahe Trend-EMA100
 2026-12-13 13:10:05 [ruecksetzer] Kauf LINK/USD: RSI 30 (überverkauft), Kurs nahe Trend-EMA100
 2026-12-13 13:10:05 [ruecksetzer] Durchlauf fertig: Wert 378.09 € (Start 500 €), 0 offene Position(en), 3 Aktion(en), US-Börse zu – nur Krypto
+2026-12-13 14:28:49 [momentum] Durchlauf fertig: Wert 480.60 € (Start 500 €), 1 offene Position(en), 0 Aktion(en), US-Börse zu – nur Krypto
+2026-12-13 14:28:49 [ruecksetzer] Durchlauf fertig: Wert 374.58 € (Start 500 €), 3 offene Position(en), 0 Aktion(en), US-Börse zu – nur Krypto
