@@ -3,7 +3,7 @@ type: topic
 tags: [finanzen, trading]
 ---
 
-# Probehandel – Stand 2026-12-13 14:28
+# Probehandel – Stand 2026-12-13 15:43
 
 Simulation mit virtuellem Geld bei Alpaca (Paper Trading), kein echtes Geld. Jede Order kostet hier wie bei Trade Republic 1 €.
 
@@ -11,13 +11,7 @@ Simulation mit virtuellem Geld bei Alpaca (Paper Trading), kein echtes Geld. Jed
 
 | Startkapital | Wert jetzt | Rendite | Trades | Gewinnquote | Gebühren |
 |---|---|---|---|---|---|
-| 500 € | 480.60 € | -3.88 % | 8 | 0.0 % | 17.00 € |
-
-Offene Positionen:
-
-| Symbol | Wert | Ergebnis |
-|---|---|---|
-| ETHUSD | 48.24 € | -1.43 % |
+| 500 € | 479.88 € | -4.02 % | 9 | 0.0 % | 18.00 € |
 
 ## Rücksetzer kaufen
 
@@ -37,6 +31,7 @@ Offene Positionen:
 
 | Zeit | Strategie | Symbol | Seite | Betrag | Ergebnis | Grund |
 |---|---|---|---|---|---|---|
+| 2026-12-13 15:43 | momentum | ETHUSD | Verkauf | 48.52 € | -2.41 € | Haltedauer 8 h erreicht (-0.8 %) |
 | 2026-12-13 13:10 | ruecksetzer | LINKUSD | Kauf | 49.06 € |  | RSI 30 (überverkauft), Kurs nahe Trend-EMA100 |
 | 2026-12-13 13:10 | ruecksetzer | DOGEUSD | Kauf | 49.04 € |  | RSI 23 (überverkauft), Kurs nahe Trend-EMA100 |
 | 2026-12-13 13:10 | ruecksetzer | AVAXUSD | Kauf | 48.92 € |  | RSI 27 (überverkauft), Kurs nahe Trend-EMA100 |
@@ -51,4 +46,3 @@ Offene Positionen:
 | 2026-12-11 17:14 | ruecksetzer | AVAXUSD | Verkauf | 49.38 € | -1.45 € | RSI 57 erholt (+0.0 %) |
 | 2026-12-11 15:46 | ruecksetzer | AVAXUSD | Kauf | 48.96 € |  | RSI 27 (überverkauft), Kurs nahe Trend-EMA100 |
 | 2026-12-11 15:46 | ruecksetzer | PLTR | Verkauf | 48.10 € | -3.89 € | Stop-Loss bei -3.8 % |
-| 2026-12-11 02:41 | ruecksetzer | AVAXUSD | Verkauf | 49.28 € | -1.58 € | RSI 56 erholt (+1.7 %) |
