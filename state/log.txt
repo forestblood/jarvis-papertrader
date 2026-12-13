@@ -925,3 +925,5 @@
 2026-12-13 07:18:35 [momentum] Kauf ETH/USD: Ausbruch über 60-Min-Hoch 1489.69, Volumen 17.2x
 2026-12-13 07:18:35 [momentum] Durchlauf fertig: Wert 482.42 € (Start 500 €), 0 offene Position(en), 1 Aktion(en), US-Börse zu – nur Krypto
 2026-12-13 07:18:36 [ruecksetzer] Durchlauf fertig: Wert 378.09 € (Start 500 €), 0 offene Position(en), 0 Aktion(en), US-Börse zu – nur Krypto
+2026-12-13 09:22:54 [momentum] Durchlauf fertig: Wert 481.12 € (Start 500 €), 1 offene Position(en), 0 Aktion(en), US-Börse zu – nur Krypto
+2026-12-13 09:22:55 [ruecksetzer] Durchlauf fertig: Wert 378.09 € (Start 500 €), 0 offene Position(en), 0 Aktion(en), US-Börse zu – nur Krypto
