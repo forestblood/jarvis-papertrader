@@ -1,11 +1,11 @@
 {
- "stand": "2026-12-13 12:10",
+ "stand": "2026-12-13 13:09",
  "hinweis": "Probehandel bei Alpaca (Paper). Kein echtes Geld. Gebühren wie Trade Republic simuliert (1 € je Order).",
  "strategien": {
   "momentum": {
    "start_eur": 500,
-   "wert_eur": 480.6,
-   "rendite_prozent": -3.88,
+   "wert_eur": 480.52,
+   "rendite_prozent": -3.9,
    "bargeld_eur": 432.36,
    "gebuehren_eur": 17.0,
    "trades_abgeschlossen": 8,
@@ -19,9 +19,9 @@
      "menge": 0.036374668,
      "seit": "2026-12-13T06:18:33.941762+00:00",
      "einstand_usd": 1493.379,
-     "kurs_usd": 1472.02,
-     "wert_eur": 48.24,
-     "ergebnis_prozent": -1.43
+     "kurs_usd": 1469.7,
+     "wert_eur": 48.16,
+     "ergebnis_prozent": -1.59
     }
    ],
    "gesperrt": null,
@@ -36,16 +36,44 @@
   },
   "ruecksetzer": {
    "start_eur": 500,
-   "wert_eur": 378.09,
-   "rendite_prozent": -24.38,
-   "bargeld_eur": 378.09,
-   "gebuehren_eur": 114.0,
+   "wert_eur": 374.65,
+   "rendite_prozent": -25.07,
+   "bargeld_eur": 228.06,
+   "gebuehren_eur": 117.0,
    "trades_abgeschlossen": 57,
    "gewinnquote_prozent": 0.0,
    "ergebnis_heute_eur": -1.64,
    "bester_trade_eur": -0.0,
    "schlechtester_trade_eur": -4.26,
-   "positionen": [],
+   "positionen": [
+    {
+     "symbol": "AVAXUSD",
+     "menge": 9.330056089,
+     "seit": "2026-12-13T12:09:59.916674+00:00",
+     "einstand_usd": 5.806,
+     "kurs_usd": 5.8285,
+     "wert_eur": 48.99,
+     "ergebnis_prozent": 0.39
+    },
+    {
+     "symbol": "DOGEUSD",
+     "menge": 1130.132330281,
+     "seit": "2026-12-13T12:09:59.916674+00:00",
+     "einstand_usd": 0.0481,
+     "kurs_usd": 0.0478,
+     "wert_eur": 48.69,
+     "ergebnis_prozent": -0.46
+    },
+    {
+     "symbol": "LINKUSD",
+     "menge": 7.541962799,
+     "seit": "2026-12-13T12:09:59.916674+00:00",
+     "einstand_usd": 7.202,
+     "kurs_usd": 7.1968,
+     "wert_eur": 48.9,
+     "ergebnis_prozent": -0.07
+    }
+   ],
    "gesperrt": null,
    "name": "Rücksetzer kaufen",
    "regeln": {

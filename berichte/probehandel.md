@@ -3,7 +3,7 @@ type: topic
 tags: [finanzen, trading]
 ---
 
-# Probehandel – Stand 2026-12-13 12:10
+# Probehandel – Stand 2026-12-13 13:09
 
 Simulation mit virtuellem Geld bei Alpaca (Paper Trading), kein echtes Geld. Jede Order kostet hier wie bei Trade Republic 1 €.
 
@@ -11,24 +11,35 @@ Simulation mit virtuellem Geld bei Alpaca (Paper Trading), kein echtes Geld. Jed
 
 | Startkapital | Wert jetzt | Rendite | Trades | Gewinnquote | Gebühren |
 |---|---|---|---|---|---|
-| 500 € | 480.60 € | -3.88 % | 8 | 0.0 % | 17.00 € |
+| 500 € | 480.52 € | -3.90 % | 8 | 0.0 % | 17.00 € |
 
 Offene Positionen:
 
 | Symbol | Wert | Ergebnis |
 |---|---|---|
-| ETHUSD | 48.24 € | -1.43 % |
+| ETHUSD | 48.16 € | -1.59 % |
 
 ## Rücksetzer kaufen
 
 | Startkapital | Wert jetzt | Rendite | Trades | Gewinnquote | Gebühren |
 |---|---|---|---|---|---|
-| 500 € | 378.09 € | -24.38 % | 57 | 0.0 % | 114.00 € |
+| 500 € | 374.65 € | -25.07 % | 57 | 0.0 % | 117.00 € |
+
+Offene Positionen:
+
+| Symbol | Wert | Ergebnis |
+|---|---|---|
+| AVAXUSD | 48.99 € | +0.39 % |
+| DOGEUSD | 48.69 € | -0.46 % |
+| LINKUSD | 48.90 € | -0.07 % |
 
 ## Letzte Ausführungen
 
 | Zeit | Strategie | Symbol | Seite | Betrag | Ergebnis | Grund |
 |---|---|---|---|---|---|---|
+| 2026-12-13 13:10 | ruecksetzer | LINKUSD | Kauf | 49.06 € |  | RSI 30 (überverkauft), Kurs nahe Trend-EMA100 |
+| 2026-12-13 13:10 | ruecksetzer | DOGEUSD | Kauf | 49.04 € |  | RSI 23 (überverkauft), Kurs nahe Trend-EMA100 |
+| 2026-12-13 13:10 | ruecksetzer | AVAXUSD | Kauf | 48.92 € |  | RSI 27 (überverkauft), Kurs nahe Trend-EMA100 |
 | 2026-12-13 07:18 | momentum | ETHUSD | Kauf | 49.06 € |  | Ausbruch über 60-Min-Hoch 1489.69, Volumen 17.2x |
 | 2026-12-13 03:30 | ruecksetzer | BTCUSD | Verkauf | 49.24 € | -1.64 € | RSI 64 erholt (+0.7 %) |
 | 2026-12-13 00:44 | ruecksetzer | BTCUSD | Kauf | 49.03 € |  | RSI 30 (überverkauft), Kurs nahe Trend-EMA100 |
@@ -41,6 +52,3 @@ Offene Positionen:
 | 2026-12-11 15:46 | ruecksetzer | AVAXUSD | Kauf | 48.96 € |  | RSI 27 (überverkauft), Kurs nahe Trend-EMA100 |
 | 2026-12-11 15:46 | ruecksetzer | PLTR | Verkauf | 48.10 € | -3.89 € | Stop-Loss bei -3.8 % |
 | 2026-12-11 02:41 | ruecksetzer | AVAXUSD | Verkauf | 49.28 € | -1.58 € | RSI 56 erholt (+1.7 %) |
-| 2026-12-11 00:02 | ruecksetzer | AVAXUSD | Kauf | 48.97 € |  | RSI 23 (überverkauft), Kurs nahe Trend-EMA100 |
-| 2026-12-10 22:56 | momentum | ETHUSD | Verkauf | 48.06 € | -2.83 € | Haltedauer 9 h erreicht (-1.7 %) |
-| 2026-12-10 20:15 | ruecksetzer | PLTR | Kauf | 49.99 € |  | RSI 29 (überverkauft), Kurs nahe Trend-EMA100 |

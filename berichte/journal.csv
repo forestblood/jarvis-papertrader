@@ -130,3 +130,6 @@ zeit,strategie,symbol,seite,menge,preis_usd,betrag_eur,gebuehr_eur,ergebnis_eur,
 2026-12-13 00:44,ruecksetzer,BTCUSD,Kauf,0.00114453,47549.4700,49.03,1.00,,"RSI 30 (überverkauft), Kurs nahe Trend-EMA100"
 2026-12-13 03:30,ruecksetzer,BTCUSD,Verkauf,0.00114167,47876.7160,49.24,1.00,-1.64,RSI 64 erholt (+0.7 %)
 2026-12-13 07:18,momentum,ETHUSD,Kauf,0.0364658,1493.3790,49.06,1.00,,"Ausbruch über 60-Min-Hoch 1489.69, Volumen 17.2x"
+2026-12-13 13:10,ruecksetzer,AVAXUSD,Kauf,9.35344,5.8060,48.92,1.00,,"RSI 27 (überverkauft), Kurs nahe Trend-EMA100"
+2026-12-13 13:10,ruecksetzer,DOGEUSD,Kauf,1132.96,0.0481,49.04,1.00,,"RSI 23 (überverkauft), Kurs nahe Trend-EMA100"
+2026-12-13 13:10,ruecksetzer,LINKUSD,Kauf,7.56086,7.2020,49.06,1.00,,"RSI 30 (überverkauft), Kurs nahe Trend-EMA100"
