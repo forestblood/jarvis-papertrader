@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-13 23:42",
+ "stand": "2026-12-14 00:36",
  "hinweis": "Probehandel bei Alpaca (Paper). Kein echtes Geld. Gebühren wie Trade Republic simuliert (1 € je Order).",
  "strategien": {
   "momentum": {
@@ -10,7 +10,7 @@
    "gebuehren_eur": 18.0,
    "trades_abgeschlossen": 9,
    "gewinnquote_prozent": 0.0,
-   "ergebnis_heute_eur": -2.41,
+   "ergebnis_heute_eur": 0,
    "bester_trade_eur": -0.19,
    "schlechtester_trade_eur": -3.28,
    "positionen": [],
@@ -32,7 +32,7 @@
    "gebuehren_eur": 120.0,
    "trades_abgeschlossen": 60,
    "gewinnquote_prozent": 0.0,
-   "ergebnis_heute_eur": -7.4,
+   "ergebnis_heute_eur": 0,
    "bester_trade_eur": -0.0,
    "schlechtester_trade_eur": -4.26,
    "positionen": [],
