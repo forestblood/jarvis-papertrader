@@ -993,3 +993,6 @@
 2026-12-14 22:02:39 [ruecksetzer] Durchlauf fertig: Wert 371.89 € (Start 500 €), 0 offene Position(en), 3 Aktion(en), US-Börse zu – nur Krypto
 2026-12-14 23:01:57 [momentum] Durchlauf fertig: Wert 479.88 € (Start 500 €), 0 offene Position(en), 0 Aktion(en), US-Börse zu – nur Krypto
 2026-12-14 23:01:58 [ruecksetzer] Durchlauf fertig: Wert 369.18 € (Start 500 €), 3 offene Position(en), 0 Aktion(en), US-Börse zu – nur Krypto
+2026-12-15 00:18:42 [momentum] Durchlauf fertig: Wert 479.88 € (Start 500 €), 0 offene Position(en), 0 Aktion(en), US-Börse zu – nur Krypto
+2026-12-15 00:18:43 [ruecksetzer] Verkauf DOGE/USD: Stop-Loss bei -2.3 %
+2026-12-15 00:18:43 [ruecksetzer] Durchlauf fertig: Wert 367.01 € (Start 500 €), 3 offene Position(en), 1 Aktion(en), US-Börse zu – nur Krypto
