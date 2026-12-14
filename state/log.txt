@@ -976,3 +976,5 @@
 2026-12-14 11:12:37 [ruecksetzer] Durchlauf fertig: Wert 371.89 € (Start 500 €), 0 offene Position(en), 0 Aktion(en), US-Börse zu – nur Krypto
 2026-12-14 13:00:38 [momentum] Durchlauf fertig: Wert 479.88 € (Start 500 €), 0 offene Position(en), 0 Aktion(en), US-Börse zu – nur Krypto
 2026-12-14 13:00:39 [ruecksetzer] Durchlauf fertig: Wert 371.89 € (Start 500 €), 0 offene Position(en), 0 Aktion(en), US-Börse zu – nur Krypto
+2026-12-14 14:48:38 [momentum] Durchlauf fertig: Wert 479.88 € (Start 500 €), 0 offene Position(en), 0 Aktion(en), US-Börse zu – nur Krypto
+2026-12-14 14:48:39 [ruecksetzer] Durchlauf fertig: Wert 371.89 € (Start 500 €), 0 offene Position(en), 0 Aktion(en), US-Börse zu – nur Krypto
