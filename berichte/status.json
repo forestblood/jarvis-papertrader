@@ -1,11 +1,11 @@
 {
- "stand": "2026-12-15 21:42",
+ "stand": "2026-12-15 22:50",
  "hinweis": "Probehandel bei Alpaca (Paper). Kein echtes Geld. Gebühren wie Trade Republic simuliert (1 € je Order).",
  "strategien": {
   "momentum": {
    "start_eur": 500,
-   "wert_eur": 474.93,
-   "rendite_prozent": -5.01,
+   "wert_eur": 474.3,
+   "rendite_prozent": -5.14,
    "bargeld_eur": 328.89,
    "gebuehren_eur": 21.0,
    "trades_abgeschlossen": 9,
@@ -28,18 +28,18 @@
      "menge": 0.001190762,
      "seit": "2026-12-15T18:09:08.743485+00:00",
      "einstand_usd": 45600.56,
-     "kurs_usd": 45460.3,
-     "wert_eur": 48.77,
-     "ergebnis_prozent": -0.31
+     "kurs_usd": 45261.0,
+     "wert_eur": 48.55,
+     "ergebnis_prozent": -0.74
     },
     {
      "symbol": "MSTR",
      "menge": 0.949910983,
      "seit": "2026-12-15T18:09:08.743485+00:00",
      "einstand_usd": 58.416,
-     "kurs_usd": 57.252,
-     "wert_eur": 48.99,
-     "ergebnis_prozent": -1.99
+     "kurs_usd": 56.77,
+     "wert_eur": 48.58,
+     "ergebnis_prozent": -2.82
     }
    ],
    "gesperrt": null,
