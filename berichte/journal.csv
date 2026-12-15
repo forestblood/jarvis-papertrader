@@ -143,3 +143,6 @@ zeit,strategie,symbol,seite,menge,preis_usd,betrag_eur,gebuehr_eur,ergebnis_eur,
 2026-12-15 00:18,ruecksetzer,DOGEUSD,Verkauf,1173.83,0.0454,48.03,1.00,-2.92,Stop-Loss bei -2.3 %
 2026-12-15 04:50,ruecksetzer,BTCUSD,Verkauf,0.00117506,45115.4000,47.76,1.00,-3.19,Stop-Loss bei -2.4 %
 2026-12-15 06:23,ruecksetzer,AVAXUSD,Verkauf,9.71117,5.4880,48.01,1.00,-2.89,Haltedauer 8 h erreicht (-1.0 %)
+2026-12-15 16:19,ruecksetzer,HOOD,Kauf,0.848134,65.4260,49.99,1.00,,"RSI 27 (überverkauft), Kurs nahe Trend-EMA100"
+2026-12-15 16:19,ruecksetzer,DOGEUSD,Kauf,1219.72,0.0446,49.03,1.00,,"RSI 30 (überverkauft), Kurs nahe Trend-EMA100"
+2026-12-15 16:19,ruecksetzer,SOLUSD,Kauf,0.988909,55.0000,49.00,1.00,,"RSI 30 (überverkauft), Kurs nahe Trend-EMA100"

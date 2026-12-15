@@ -3,7 +3,7 @@ type: topic
 tags: [finanzen, trading]
 ---
 
-# Probehandel – Stand 2026-12-15 14:44
+# Probehandel – Stand 2026-12-15 16:19
 
 Simulation mit virtuellem Geld bei Alpaca (Paper Trading), kein echtes Geld. Jede Order kostet hier wie bei Trade Republic 1 €.
 
@@ -17,12 +17,23 @@ Simulation mit virtuellem Geld bei Alpaca (Paper Trading), kein echtes Geld. Jed
 
 | Startkapital | Wert jetzt | Rendite | Trades | Gewinnquote | Gebühren |
 |---|---|---|---|---|---|
-| 500 € | 362.67 € | -27.47 % | 63 | 0.0 % | 126.00 € |
+| 500 € | 359.41 € | -28.12 % | 63 | 0.0 % | 129.00 € |
+
+Offene Positionen:
+
+| Symbol | Wert | Ergebnis |
+|---|---|---|
+| DOGEUSD | 48.95 € | +0.09 % |
+| HOOD | 49.99 € | -0.01 % |
+| SOLUSD | 48.82 € | -0.13 % |
 
 ## Letzte Ausführungen
 
 | Zeit | Strategie | Symbol | Seite | Betrag | Ergebnis | Grund |
 |---|---|---|---|---|---|---|
+| 2026-12-15 16:19 | ruecksetzer | SOLUSD | Kauf | 49.00 € |  | RSI 30 (überverkauft), Kurs nahe Trend-EMA100 |
+| 2026-12-15 16:19 | ruecksetzer | DOGEUSD | Kauf | 49.03 € |  | RSI 30 (überverkauft), Kurs nahe Trend-EMA100 |
+| 2026-12-15 16:19 | ruecksetzer | HOOD | Kauf | 49.99 € |  | RSI 27 (überverkauft), Kurs nahe Trend-EMA100 |
 | 2026-12-15 06:23 | ruecksetzer | AVAXUSD | Verkauf | 48.01 € | -2.89 € | Haltedauer 8 h erreicht (-1.0 %) |
 | 2026-12-15 04:50 | ruecksetzer | BTCUSD | Verkauf | 47.76 € | -3.19 € | Stop-Loss bei -2.4 % |
 | 2026-12-15 00:18 | ruecksetzer | DOGEUSD | Verkauf | 48.03 € | -2.92 € | Stop-Loss bei -2.3 % |
@@ -35,6 +46,3 @@ Simulation mit virtuellem Geld bei Alpaca (Paper Trading), kein echtes Geld. Jed
 | 2026-12-13 15:43 | momentum | ETHUSD | Verkauf | 48.52 € | -2.41 € | Haltedauer 8 h erreicht (-0.8 %) |
 | 2026-12-13 13:10 | ruecksetzer | LINKUSD | Kauf | 49.06 € |  | RSI 30 (überverkauft), Kurs nahe Trend-EMA100 |
 | 2026-12-13 13:10 | ruecksetzer | DOGEUSD | Kauf | 49.04 € |  | RSI 23 (überverkauft), Kurs nahe Trend-EMA100 |
-| 2026-12-13 13:10 | ruecksetzer | AVAXUSD | Kauf | 48.92 € |  | RSI 27 (überverkauft), Kurs nahe Trend-EMA100 |
-| 2026-12-13 07:18 | momentum | ETHUSD | Kauf | 49.06 € |  | Ausbruch über 60-Min-Hoch 1489.69, Volumen 17.2x |
-| 2026-12-13 03:30 | ruecksetzer | BTCUSD | Verkauf | 49.24 € | -1.64 € | RSI 64 erholt (+0.7 %) |
