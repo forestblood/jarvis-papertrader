@@ -1021,3 +1021,5 @@
 2026-12-15 16:19:49 [ruecksetzer] Kauf DOGE/USD: RSI 30 (überverkauft), Kurs nahe Trend-EMA100
 2026-12-15 16:19:49 [ruecksetzer] Kauf SOL/USD: RSI 30 (überverkauft), Kurs nahe Trend-EMA100
 2026-12-15 16:19:49 [ruecksetzer] Durchlauf fertig: Wert 362.67 € (Start 500 €), 0 offene Position(en), 3 Aktion(en)
+2026-12-15 17:56:02 [momentum] Durchlauf fertig: Wert 479.88 € (Start 500 €), 0 offene Position(en), 0 Aktion(en)
+2026-12-15 17:56:03 [ruecksetzer] Durchlauf fertig: Wert 359.27 € (Start 500 €), 3 offene Position(en), 0 Aktion(en)
