@@ -1006,3 +1006,5 @@
 2026-12-15 06:23:35 [momentum] Durchlauf fertig: Wert 479.88 € (Start 500 €), 0 offene Position(en), 0 Aktion(en), US-Börse zu – nur Krypto
 2026-12-15 06:23:36 [ruecksetzer] Verkauf AVAX/USD: Haltedauer 8 h erreicht (-1.0 %)
 2026-12-15 06:23:36 [ruecksetzer] Durchlauf fertig: Wert 363.99 € (Start 500 €), 1 offene Position(en), 1 Aktion(en), US-Börse zu – nur Krypto
+2026-12-15 08:05:17 [momentum] Durchlauf fertig: Wert 479.88 € (Start 500 €), 0 offene Position(en), 0 Aktion(en), US-Börse zu – nur Krypto
+2026-12-15 08:05:18 [ruecksetzer] Durchlauf fertig: Wert 362.67 € (Start 500 €), 0 offene Position(en), 0 Aktion(en), US-Börse zu – nur Krypto
