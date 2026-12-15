@@ -146,3 +146,9 @@ zeit,strategie,symbol,seite,menge,preis_usd,betrag_eur,gebuehr_eur,ergebnis_eur,
 2026-12-15 16:19,ruecksetzer,HOOD,Kauf,0.848134,65.4260,49.99,1.00,,"RSI 27 (überverkauft), Kurs nahe Trend-EMA100"
 2026-12-15 16:19,ruecksetzer,DOGEUSD,Kauf,1219.72,0.0446,49.03,1.00,,"RSI 30 (überverkauft), Kurs nahe Trend-EMA100"
 2026-12-15 16:19,ruecksetzer,SOLUSD,Kauf,0.988909,55.0000,49.00,1.00,,"RSI 30 (überverkauft), Kurs nahe Trend-EMA100"
+2026-12-15 19:09,momentum,MSTR,Kauf,0.949911,58.4160,49.99,1.00,,"Ausbruch über Eröffnungsspanne 58.41, über VWAP, Volumen 2.7x"
+2026-12-15 19:09,momentum,AVAXUSD,Kauf,9.66564,5.6220,48.96,1.00,,"Ausbruch über 60-Min-Hoch 5.58, Volumen 8.9x"
+2026-12-15 19:09,momentum,BTCUSD,Kauf,0.00119375,45600.5600,49.04,1.00,,"Ausbruch über 60-Min-Hoch 45366.70, Volumen 13.5x"
+2026-12-15 19:09,ruecksetzer,DOGEUSD,Verkauf,1216.67,0.0453,49.64,1.00,-1.31,RSI 67 erholt (+0.1 %)
+2026-12-15 19:09,ruecksetzer,HOOD,Verkauf,0.848134,65.0820,49.73,1.00,-2.26,RSI 59 erholt (-0.5 %)
+2026-12-15 19:09,ruecksetzer,SOLUSD,Verkauf,0.986437,56.2700,50.01,1.00,-0.92,Gewinnziel bei 2.6 %

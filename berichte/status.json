@@ -1,19 +1,47 @@
 {
- "stand": "2026-12-15 17:56",
+ "stand": "2026-12-15 19:09",
  "hinweis": "Probehandel bei Alpaca (Paper). Kein echtes Geld. Gebühren wie Trade Republic simuliert (1 € je Order).",
  "strategien": {
   "momentum": {
    "start_eur": 500,
-   "wert_eur": 479.88,
-   "rendite_prozent": -4.02,
-   "bargeld_eur": 479.88,
-   "gebuehren_eur": 18.0,
+   "wert_eur": 476.45,
+   "rendite_prozent": -4.71,
+   "bargeld_eur": 328.89,
+   "gebuehren_eur": 21.0,
    "trades_abgeschlossen": 9,
    "gewinnquote_prozent": 0.0,
    "ergebnis_heute_eur": 0,
    "bester_trade_eur": -0.19,
    "schlechtester_trade_eur": -3.28,
-   "positionen": [],
+   "positionen": [
+    {
+     "symbol": "AVAXUSD",
+     "menge": 9.641477829,
+     "seit": "2026-12-15T18:09:08.743485+00:00",
+     "einstand_usd": 5.622,
+     "kurs_usd": 5.6021,
+     "wert_eur": 48.66,
+     "ergebnis_prozent": -0.35
+    },
+    {
+     "symbol": "BTCUSD",
+     "menge": 0.001190762,
+     "seit": "2026-12-15T18:09:08.743485+00:00",
+     "einstand_usd": 45600.56,
+     "kurs_usd": 45596.9,
+     "wert_eur": 48.91,
+     "ergebnis_prozent": -0.01
+    },
+    {
+     "symbol": "MSTR",
+     "menge": 0.949910983,
+     "seit": "2026-12-15T18:09:08.743485+00:00",
+     "einstand_usd": 58.416,
+     "kurs_usd": 58.41,
+     "wert_eur": 49.99,
+     "ergebnis_prozent": -0.01
+    }
+   ],
    "gesperrt": null,
    "name": "Momentum / Ausbruch",
    "regeln": {
@@ -26,44 +54,16 @@
   },
   "ruecksetzer": {
    "start_eur": 500,
-   "wert_eur": 359.27,
-   "rendite_prozent": -28.15,
-   "bargeld_eur": 211.66,
-   "gebuehren_eur": 129.0,
-   "trades_abgeschlossen": 63,
+   "wert_eur": 358.03,
+   "rendite_prozent": -28.39,
+   "bargeld_eur": 358.03,
+   "gebuehren_eur": 132.0,
+   "trades_abgeschlossen": 66,
    "gewinnquote_prozent": 0.0,
-   "ergebnis_heute_eur": -9.0,
+   "ergebnis_heute_eur": -13.49,
    "bester_trade_eur": -0.0,
    "schlechtester_trade_eur": -4.26,
-   "positionen": [
-    {
-     "symbol": "DOGEUSD",
-     "menge": 1216.671941136,
-     "seit": "2026-12-15T15:19:47.753439+00:00",
-     "einstand_usd": 0.0446,
-     "kurs_usd": 0.0446,
-     "wert_eur": 48.93,
-     "ergebnis_prozent": 0.06
-    },
-    {
-     "symbol": "HOOD",
-     "menge": 0.848133769,
-     "seit": "2026-12-15T15:19:47.753439+00:00",
-     "einstand_usd": 65.426,
-     "kurs_usd": 64.5765,
-     "wert_eur": 49.34,
-     "ergebnis_prozent": -1.3
-    },
-    {
-     "symbol": "SOLUSD",
-     "menge": 0.986436975,
-     "seit": "2026-12-15T15:19:47.753439+00:00",
-     "einstand_usd": 55.0,
-     "kurs_usd": 55.529,
-     "wert_eur": 49.35,
-     "ergebnis_prozent": 0.96
-    }
-   ],
+   "positionen": [],
    "gesperrt": null,
    "name": "Rücksetzer kaufen",
    "regeln": {

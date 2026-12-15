@@ -1023,3 +1023,11 @@
 2026-12-15 16:19:49 [ruecksetzer] Durchlauf fertig: Wert 362.67 € (Start 500 €), 0 offene Position(en), 3 Aktion(en)
 2026-12-15 17:56:02 [momentum] Durchlauf fertig: Wert 479.88 € (Start 500 €), 0 offene Position(en), 0 Aktion(en)
 2026-12-15 17:56:03 [ruecksetzer] Durchlauf fertig: Wert 359.27 € (Start 500 €), 3 offene Position(en), 0 Aktion(en)
+2026-12-15 19:09:12 [momentum] Kauf MSTR: Ausbruch über Eröffnungsspanne 58.41, über VWAP, Volumen 2.7x
+2026-12-15 19:09:12 [momentum] Kauf AVAX/USD: Ausbruch über 60-Min-Hoch 5.58, Volumen 8.9x
+2026-12-15 19:09:12 [momentum] Kauf BTC/USD: Ausbruch über 60-Min-Hoch 45366.70, Volumen 13.5x
+2026-12-15 19:09:12 [momentum] Durchlauf fertig: Wert 479.88 € (Start 500 €), 0 offene Position(en), 3 Aktion(en)
+2026-12-15 19:09:14 [ruecksetzer] Verkauf DOGE/USD: RSI 67 erholt (+0.1 %)
+2026-12-15 19:09:14 [ruecksetzer] Verkauf HOOD: RSI 59 erholt (-0.5 %)
+2026-12-15 19:09:14 [ruecksetzer] Verkauf SOL/USD: Gewinnziel bei 2.6 %
+2026-12-15 19:09:14 [ruecksetzer] Durchlauf fertig: Wert 360.49 € (Start 500 €), 3 offene Position(en), 3 Aktion(en)
