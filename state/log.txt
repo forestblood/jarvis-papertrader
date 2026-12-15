@@ -1003,3 +1003,6 @@
 2026-12-15 04:50:11 [momentum] Durchlauf fertig: Wert 479.88 € (Start 500 €), 0 offene Position(en), 0 Aktion(en), US-Börse zu – nur Krypto
 2026-12-15 04:50:13 [ruecksetzer] Verkauf BTC/USD: Stop-Loss bei -2.4 %
 2026-12-15 04:50:13 [ruecksetzer] Durchlauf fertig: Wert 365.00 € (Start 500 €), 2 offene Position(en), 1 Aktion(en), US-Börse zu – nur Krypto
+2026-12-15 06:23:35 [momentum] Durchlauf fertig: Wert 479.88 € (Start 500 €), 0 offene Position(en), 0 Aktion(en), US-Börse zu – nur Krypto
+2026-12-15 06:23:36 [ruecksetzer] Verkauf AVAX/USD: Haltedauer 8 h erreicht (-1.0 %)
+2026-12-15 06:23:36 [ruecksetzer] Durchlauf fertig: Wert 363.99 € (Start 500 €), 1 offene Position(en), 1 Aktion(en), US-Börse zu – nur Krypto
