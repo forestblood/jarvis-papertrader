@@ -1000,3 +1000,6 @@
 2026-12-15 01:30:47 [ruecksetzer] Durchlauf fertig: Wert 366.52 € (Start 500 €), 2 offene Position(en), 0 Aktion(en), US-Börse zu – nur Krypto
 2026-12-15 03:13:27 [momentum] Durchlauf fertig: Wert 479.88 € (Start 500 €), 0 offene Position(en), 0 Aktion(en), US-Börse zu – nur Krypto
 2026-12-15 03:13:27 [ruecksetzer] Durchlauf fertig: Wert 365.37 € (Start 500 €), 2 offene Position(en), 0 Aktion(en), US-Börse zu – nur Krypto
+2026-12-15 04:50:11 [momentum] Durchlauf fertig: Wert 479.88 € (Start 500 €), 0 offene Position(en), 0 Aktion(en), US-Börse zu – nur Krypto
+2026-12-15 04:50:13 [ruecksetzer] Verkauf BTC/USD: Stop-Loss bei -2.4 %
+2026-12-15 04:50:13 [ruecksetzer] Durchlauf fertig: Wert 365.00 € (Start 500 €), 2 offene Position(en), 1 Aktion(en), US-Börse zu – nur Krypto

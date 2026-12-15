@@ -141,3 +141,4 @@ zeit,strategie,symbol,seite,menge,preis_usd,betrag_eur,gebuehr_eur,ergebnis_eur,
 2026-12-14 22:02,ruecksetzer,BTCUSD,Kauf,0.001178,46209.9010,49.04,1.00,,"RSI 28 (überverkauft), Kurs nahe Trend-EMA100"
 2026-12-14 22:02,ruecksetzer,DOGEUSD,Kauf,1176.77,0.0462,49.02,1.00,,"RSI 23 (überverkauft), Kurs nahe Trend-EMA100"
 2026-12-15 00:18,ruecksetzer,DOGEUSD,Verkauf,1173.83,0.0454,48.03,1.00,-2.92,Stop-Loss bei -2.3 %
+2026-12-15 04:50,ruecksetzer,BTCUSD,Verkauf,0.00117506,45115.4000,47.76,1.00,-3.19,Stop-Loss bei -2.4 %
