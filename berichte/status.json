@@ -1,45 +1,27 @@
 {
- "stand": "2026-12-15 23:56",
+ "stand": "2026-12-16 01:00",
  "hinweis": "Probehandel bei Alpaca (Paper). Kein echtes Geld. Gebühren wie Trade Republic simuliert (1 € je Order).",
  "strategien": {
   "momentum": {
    "start_eur": 500,
-   "wert_eur": 473.98,
-   "rendite_prozent": -5.2,
-   "bargeld_eur": 328.89,
-   "gebuehren_eur": 21.0,
-   "trades_abgeschlossen": 9,
+   "wert_eur": 469.54,
+   "rendite_prozent": -6.09,
+   "bargeld_eur": 422.03,
+   "gebuehren_eur": 23.0,
+   "trades_abgeschlossen": 11,
    "gewinnquote_prozent": 0.0,
-   "ergebnis_heute_eur": 0,
+   "ergebnis_heute_eur": -6.62,
    "bester_trade_eur": -0.19,
-   "schlechtester_trade_eur": -3.28,
+   "schlechtester_trade_eur": -3.45,
    "positionen": [
-    {
-     "symbol": "AVAXUSD",
-     "menge": 9.641477829,
-     "seit": "2026-12-15T18:09:08.743485+00:00",
-     "einstand_usd": 5.622,
-     "kurs_usd": 5.584,
-     "wert_eur": 48.5,
-     "ergebnis_prozent": -0.68
-    },
-    {
-     "symbol": "BTCUSD",
-     "menge": 0.001190762,
-     "seit": "2026-12-15T18:09:08.743485+00:00",
-     "einstand_usd": 45600.56,
-     "kurs_usd": 44958.1,
-     "wert_eur": 48.23,
-     "ergebnis_prozent": -1.41
-    },
     {
      "symbol": "MSTR",
      "menge": 0.949910983,
      "seit": "2026-12-15T18:09:08.743485+00:00",
      "einstand_usd": 58.416,
-     "kurs_usd": 56.5052,
-     "wert_eur": 48.36,
-     "ergebnis_prozent": -3.27
+     "kurs_usd": 55.52,
+     "wert_eur": 47.51,
+     "ergebnis_prozent": -4.96
     }
    ],
    "gesperrt": null,
@@ -54,16 +36,26 @@
   },
   "ruecksetzer": {
    "start_eur": 500,
-   "wert_eur": 358.03,
-   "rendite_prozent": -28.39,
-   "bargeld_eur": 358.03,
-   "gebuehren_eur": 132.0,
+   "wert_eur": 356.98,
+   "rendite_prozent": -28.6,
+   "bargeld_eur": 308.01,
+   "gebuehren_eur": 133.0,
    "trades_abgeschlossen": 66,
    "gewinnquote_prozent": 0.0,
-   "ergebnis_heute_eur": -13.49,
+   "ergebnis_heute_eur": 0,
    "bester_trade_eur": -0.0,
    "schlechtester_trade_eur": -4.26,
-   "positionen": [],
+   "positionen": [
+    {
+     "symbol": "ETHUSD",
+     "menge": 0.039367328,
+     "seit": "2026-12-16T00:00:02.556458+00:00",
+     "einstand_usd": 1378.749,
+     "kurs_usd": 1380.66,
+     "wert_eur": 48.97,
+     "ergebnis_prozent": 0.14
+    }
+   ],
    "gesperrt": null,
    "name": "Rücksetzer kaufen",
    "regeln": {

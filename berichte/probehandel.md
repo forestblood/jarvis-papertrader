@@ -3,7 +3,7 @@ type: topic
 tags: [finanzen, trading]
 ---
 
-# Probehandel – Stand 2026-12-15 23:56
+# Probehandel – Stand 2026-12-16 01:00
 
 Simulation mit virtuellem Geld bei Alpaca (Paper Trading), kein echtes Geld. Jede Order kostet hier wie bei Trade Republic 1 €.
 
@@ -11,26 +11,33 @@ Simulation mit virtuellem Geld bei Alpaca (Paper Trading), kein echtes Geld. Jed
 
 | Startkapital | Wert jetzt | Rendite | Trades | Gewinnquote | Gebühren |
 |---|---|---|---|---|---|
-| 500 € | 473.98 € | -5.20 % | 9 | 0.0 % | 21.00 € |
+| 500 € | 469.54 € | -6.09 % | 11 | 0.0 % | 23.00 € |
 
 Offene Positionen:
 
 | Symbol | Wert | Ergebnis |
 |---|---|---|
-| AVAXUSD | 48.50 € | -0.68 % |
-| BTCUSD | 48.23 € | -1.41 % |
-| MSTR | 48.36 € | -3.27 % |
+| MSTR | 47.51 € | -4.96 % |
 
 ## Rücksetzer kaufen
 
 | Startkapital | Wert jetzt | Rendite | Trades | Gewinnquote | Gebühren |
 |---|---|---|---|---|---|
-| 500 € | 358.03 € | -28.39 % | 66 | 0.0 % | 132.00 € |
+| 500 € | 356.98 € | -28.60 % | 66 | 0.0 % | 133.00 € |
+
+Offene Positionen:
+
+| Symbol | Wert | Ergebnis |
+|---|---|---|
+| ETHUSD | 48.97 € | +0.14 % |
 
 ## Letzte Ausführungen
 
 | Zeit | Strategie | Symbol | Seite | Betrag | Ergebnis | Grund |
 |---|---|---|---|---|---|---|
+| 2026-12-16 01:00 | ruecksetzer | ETHUSD | Kauf | 49.02 € |  | RSI 30 (überverkauft), Kurs nahe Trend-EMA100 |
+| 2026-12-16 01:00 | momentum | BTCUSD | Verkauf | 47.47 € | -3.45 € | Stop-Loss bei -2.9 % |
+| 2026-12-16 01:00 | momentum | AVAXUSD | Verkauf | 47.67 € | -3.17 € | Stop-Loss bei -2.5 % |
 | 2026-12-15 19:09 | ruecksetzer | SOLUSD | Verkauf | 50.01 € | -0.92 € | Gewinnziel bei 2.6 % |
 | 2026-12-15 19:09 | ruecksetzer | HOOD | Verkauf | 49.73 € | -2.26 € | RSI 59 erholt (-0.5 %) |
 | 2026-12-15 19:09 | ruecksetzer | DOGEUSD | Verkauf | 49.64 € | -1.31 € | RSI 67 erholt (+0.1 %) |
@@ -43,6 +50,3 @@ Offene Positionen:
 | 2026-12-15 06:23 | ruecksetzer | AVAXUSD | Verkauf | 48.01 € | -2.89 € | Haltedauer 8 h erreicht (-1.0 %) |
 | 2026-12-15 04:50 | ruecksetzer | BTCUSD | Verkauf | 47.76 € | -3.19 € | Stop-Loss bei -2.4 % |
 | 2026-12-15 00:18 | ruecksetzer | DOGEUSD | Verkauf | 48.03 € | -2.92 € | Stop-Loss bei -2.3 % |
-| 2026-12-14 22:02 | ruecksetzer | DOGEUSD | Kauf | 49.02 € |  | RSI 23 (überverkauft), Kurs nahe Trend-EMA100 |
-| 2026-12-14 22:02 | ruecksetzer | BTCUSD | Kauf | 49.04 € |  | RSI 28 (überverkauft), Kurs nahe Trend-EMA100 |
-| 2026-12-14 22:02 | ruecksetzer | AVAXUSD | Kauf | 48.96 € |  | RSI 18 (überverkauft), Kurs nahe Trend-EMA100 |

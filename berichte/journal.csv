@@ -152,3 +152,6 @@ zeit,strategie,symbol,seite,menge,preis_usd,betrag_eur,gebuehr_eur,ergebnis_eur,
 2026-12-15 19:09,ruecksetzer,DOGEUSD,Verkauf,1216.67,0.0453,49.64,1.00,-1.31,RSI 67 erholt (+0.1 %)
 2026-12-15 19:09,ruecksetzer,HOOD,Verkauf,0.848134,65.0820,49.73,1.00,-2.26,RSI 59 erholt (-0.5 %)
 2026-12-15 19:09,ruecksetzer,SOLUSD,Verkauf,0.986437,56.2700,50.01,1.00,-0.92,Gewinnziel bei 2.6 %
+2026-12-16 01:00,momentum,AVAXUSD,Verkauf,9.64148,5.4884,47.67,1.00,-3.17,Stop-Loss bei -2.5 %
+2026-12-16 01:00,momentum,BTCUSD,Verkauf,0.00119076,44247.7800,47.47,1.00,-3.45,Stop-Loss bei -2.9 %
+2026-12-16 01:00,ruecksetzer,ETHUSD,Kauf,0.039466,1378.7490,49.02,1.00,,"RSI 30 (überverkauft), Kurs nahe Trend-EMA100"
