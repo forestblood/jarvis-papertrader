@@ -1,29 +1,19 @@
 {
- "stand": "2026-12-16 12:19",
+ "stand": "2026-12-16 21:20",
  "hinweis": "Probehandel bei Alpaca (Paper). Kein echtes Geld. Gebühren wie Trade Republic simuliert (1 € je Order).",
  "strategien": {
   "momentum": {
    "start_eur": 500,
-   "wert_eur": 469.62,
-   "rendite_prozent": -6.08,
-   "bargeld_eur": 422.03,
-   "gebuehren_eur": 23.0,
-   "trades_abgeschlossen": 11,
+   "wert_eur": 467.09,
+   "rendite_prozent": -6.58,
+   "bargeld_eur": 467.09,
+   "gebuehren_eur": 24.0,
+   "trades_abgeschlossen": 12,
    "gewinnquote_prozent": 0.0,
-   "ergebnis_heute_eur": -6.62,
+   "ergebnis_heute_eur": -12.55,
    "bester_trade_eur": -0.19,
-   "schlechtester_trade_eur": -3.45,
-   "positionen": [
-    {
-     "symbol": "MSTR",
-     "menge": 0.949910983,
-     "seit": "2026-12-15T18:09:08.743485+00:00",
-     "einstand_usd": 58.416,
-     "kurs_usd": 55.61,
-     "wert_eur": 47.59,
-     "ergebnis_prozent": -4.8
-    }
-   ],
+   "schlechtester_trade_eur": -5.93,
+   "positionen": [],
    "gesperrt": null,
    "name": "Momentum / Ausbruch",
    "regeln": {
