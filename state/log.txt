@@ -1099,3 +1099,5 @@
 2026-12-21 03:57:00 [ruecksetzer] Kauf BTC/USD: RSI 26 (überverkauft), Kurs nahe Trend-EMA100
 2026-12-21 03:57:00 [ruecksetzer] Kauf ETH/USD: RSI 20 (überverkauft), Kurs nahe Trend-EMA100
 2026-12-21 03:57:00 [ruecksetzer] Durchlauf fertig: Wert 353.48 € (Start 500 €), 0 offene Position(en), 3 Aktion(en), US-Börse zu – nur Krypto
+2026-12-21 10:57:56 [momentum] Durchlauf fertig: Wert 467.09 € (Start 500 €), 0 offene Position(en), 0 Aktion(en), US-Börse zu – nur Krypto
+2026-12-21 10:57:57 [ruecksetzer] Durchlauf fertig: Wert 349.46 € (Start 500 €), 3 offene Position(en), 0 Aktion(en), US-Börse zu – nur Krypto
