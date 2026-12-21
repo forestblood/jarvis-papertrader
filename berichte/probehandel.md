@@ -3,7 +3,7 @@ type: topic
 tags: [finanzen, trading]
 ---
 
-# Probehandel – Stand 2026-12-21 10:57
+# Probehandel – Stand 2026-12-21 20:39
 
 Simulation mit virtuellem Geld bei Alpaca (Paper Trading), kein echtes Geld. Jede Order kostet hier wie bei Trade Republic 1 €.
 
@@ -17,20 +17,15 @@ Simulation mit virtuellem Geld bei Alpaca (Paper Trading), kein echtes Geld. Jed
 
 | Startkapital | Wert jetzt | Rendite | Trades | Gewinnquote | Gebühren |
 |---|---|---|---|---|---|
-| 500 € | 349.46 € | -30.11 % | 68 | 0.0 % | 139.00 € |
-
-Offene Positionen:
-
-| Symbol | Wert | Ergebnis |
-|---|---|---|
-| AVAXUSD | 48.39 € | -0.88 % |
-| BTCUSD | 48.68 € | -0.47 % |
-| ETHUSD | 48.92 € | +0.00 % |
+| 500 € | 344.08 € | -31.18 % | 71 | 0.0 % | 142.00 € |
 
 ## Letzte Ausführungen
 
 | Zeit | Strategie | Symbol | Seite | Betrag | Ergebnis | Grund |
 |---|---|---|---|---|---|---|
+| 2026-12-21 20:39 | ruecksetzer | ETHUSD | Verkauf | 48.21 € | -2.64 € | Haltedauer 17 h erreicht (-1.3 %) |
+| 2026-12-21 20:39 | ruecksetzer | BTCUSD | Verkauf | 48.00 € | -2.95 € | Haltedauer 17 h erreicht (-1.8 %) |
+| 2026-12-21 20:39 | ruecksetzer | AVAXUSD | Verkauf | 47.40 € | -3.31 € | Stop-Loss bei -2.8 % |
 | 2026-12-21 03:57 | ruecksetzer | ETHUSD | Kauf | 49.04 € |  | RSI 20 (überverkauft), Kurs nahe Trend-EMA100 |
 | 2026-12-21 03:57 | ruecksetzer | BTCUSD | Kauf | 49.03 € |  | RSI 26 (überverkauft), Kurs nahe Trend-EMA100 |
 | 2026-12-21 03:57 | ruecksetzer | AVAXUSD | Kauf | 48.94 € |  | RSI 27 (überverkauft), Kurs nahe Trend-EMA100 |
@@ -43,6 +38,3 @@ Offene Positionen:
 | 2026-12-16 01:00 | momentum | AVAXUSD | Verkauf | 47.67 € | -3.17 € | Stop-Loss bei -2.5 % |
 | 2026-12-15 19:09 | ruecksetzer | SOLUSD | Verkauf | 50.01 € | -0.92 € | Gewinnziel bei 2.6 % |
 | 2026-12-15 19:09 | ruecksetzer | HOOD | Verkauf | 49.73 € | -2.26 € | RSI 59 erholt (-0.5 %) |
-| 2026-12-15 19:09 | ruecksetzer | DOGEUSD | Verkauf | 49.64 € | -1.31 € | RSI 67 erholt (+0.1 %) |
-| 2026-12-15 19:09 | momentum | BTCUSD | Kauf | 49.04 € |  | Ausbruch über 60-Min-Hoch 45366.70, Volumen 13.5x |
-| 2026-12-15 19:09 | momentum | AVAXUSD | Kauf | 48.96 € |  | Ausbruch über 60-Min-Hoch 5.58, Volumen 8.9x |
