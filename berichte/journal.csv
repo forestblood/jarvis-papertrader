@@ -159,3 +159,6 @@ zeit,strategie,symbol,seite,menge,preis_usd,betrag_eur,gebuehr_eur,ergebnis_eur,
 2026-12-16 21:20,momentum,MSTR,Verkauf,0.949911,53.8240,46.06,1.00,-5.93,Stop-Loss bei -7.9 %
 2026-12-19 18:20,ruecksetzer,BTCUSD,Kauf,0.00115843,46976.4800,49.03,1.00,,"RSI 29 (überverkauft), Kurs nahe Trend-EMA100"
 2026-12-20 02:53,ruecksetzer,BTCUSD,Verkauf,0.00115553,46985.3110,48.91,1.00,-1.97,Haltedauer 9 h erreicht (-0.0 %)
+2026-12-21 03:57,ruecksetzer,AVAXUSD,Kauf,9.21874,5.8922,48.94,1.00,,"RSI 27 (überverkauft), Kurs nahe Trend-EMA100"
+2026-12-21 03:57,ruecksetzer,BTCUSD,Kauf,0.00119436,45571.5100,49.03,1.00,,"RSI 26 (überverkauft), Kurs nahe Trend-EMA100"
+2026-12-21 03:57,ruecksetzer,ETHUSD,Kauf,0.0363754,1496.3800,49.04,1.00,,"RSI 20 (überverkauft), Kurs nahe Trend-EMA100"
