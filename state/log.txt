@@ -1125,3 +1125,5 @@
 2026-12-23 15:54:45 [ruecksetzer] Verkauf LINK/USD: Haltedauer 14 h erreicht (-1.8 %)
 2026-12-23 15:54:45 [ruecksetzer] Kauf DOGE/USD: RSI 28 (überverkauft), Kurs nahe Trend-EMA100
 2026-12-23 15:54:45 [ruecksetzer] Durchlauf fertig: Wert 339.52 € (Start 500 €), 1 offene Position(en), 2 Aktion(en)
+2026-12-23 21:17:05 [momentum] Durchlauf fertig: Wert 467.09 € (Start 500 €), 0 offene Position(en), 0 Aktion(en)
+2026-12-23 21:17:05 [ruecksetzer] Durchlauf fertig: Wert 337.91 € (Start 500 €), 1 offene Position(en), 0 Aktion(en)
