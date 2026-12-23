@@ -3,7 +3,7 @@ type: topic
 tags: [finanzen, trading]
 ---
 
-# Probehandel – Stand 2026-12-23 08:14
+# Probehandel – Stand 2026-12-23 15:54
 
 Simulation mit virtuellem Geld bei Alpaca (Paper Trading), kein echtes Geld. Jede Order kostet hier wie bei Trade Republic 1 €.
 
@@ -17,18 +17,20 @@ Simulation mit virtuellem Geld bei Alpaca (Paper Trading), kein echtes Geld. Jed
 
 | Startkapital | Wert jetzt | Rendite | Trades | Gewinnquote | Gebühren |
 |---|---|---|---|---|---|
-| 500 € | 339.97 € | -32.01 % | 72 | 0.0 % | 145.00 € |
+| 500 € | 337.11 € | -32.58 % | 73 | 0.0 % | 147.00 € |
 
 Offene Positionen:
 
 | Symbol | Wert | Ergebnis |
 |---|---|---|
-| LINKUSD | 48.51 € | -0.85 % |
+| DOGEUSD | 48.86 € | -0.02 % |
 
 ## Letzte Ausführungen
 
 | Zeit | Strategie | Symbol | Seite | Betrag | Ergebnis | Grund |
 |---|---|---|---|---|---|---|
+| 2026-12-23 15:54 | ruecksetzer | DOGEUSD | Kauf | 48.99 € |  | RSI 28 (überverkauft), Kurs nahe Trend-EMA100 |
+| 2026-12-23 15:54 | ruecksetzer | LINKUSD | Verkauf | 47.79 € | -3.09 € | Haltedauer 14 h erreicht (-1.8 %) |
 | 2026-12-23 08:15 | ruecksetzer | SOLUSD | Verkauf | 48.46 € | -2.41 € | RSI 56 erholt (-0.8 %) |
 | 2026-12-23 02:13 | ruecksetzer | SOLUSD | Kauf | 49.03 € |  | RSI 28 (überverkauft), Kurs nahe Trend-EMA100 |
 | 2026-12-23 02:13 | ruecksetzer | LINKUSD | Kauf | 49.05 € |  | RSI 28 (überverkauft), Kurs nahe Trend-EMA100 |
@@ -42,5 +44,3 @@ Offene Positionen:
 | 2026-12-19 18:20 | ruecksetzer | BTCUSD | Kauf | 49.03 € |  | RSI 29 (überverkauft), Kurs nahe Trend-EMA100 |
 | 2026-12-16 21:20 | momentum | MSTR | Verkauf | 46.06 € | -5.93 € | Stop-Loss bei -7.9 % |
 | 2026-12-16 12:19 | ruecksetzer | ETHUSD | Verkauf | 48.59 € | -2.34 € | Haltedauer 11 h erreicht (-0.9 %) |
-| 2026-12-16 01:00 | ruecksetzer | ETHUSD | Kauf | 49.02 € |  | RSI 30 (überverkauft), Kurs nahe Trend-EMA100 |
-| 2026-12-16 01:00 | momentum | BTCUSD | Verkauf | 47.47 € | -3.45 € | Stop-Loss bei -2.9 % |
