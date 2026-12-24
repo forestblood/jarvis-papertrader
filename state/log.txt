@@ -1130,3 +1130,5 @@
 2026-12-24 01:26:53 [momentum] Durchlauf fertig: Wert 467.09 € (Start 500 €), 0 offene Position(en), 0 Aktion(en), US-Börse zu – nur Krypto
 2026-12-24 01:26:53 [ruecksetzer] Verkauf DOGE/USD: RSI 57 erholt (+2.2 %)
 2026-12-24 01:26:53 [ruecksetzer] Durchlauf fertig: Wert 338.18 € (Start 500 €), 1 offene Position(en), 1 Aktion(en), US-Börse zu – nur Krypto
+2026-12-24 07:31:22 [momentum] Durchlauf fertig: Wert 467.09 € (Start 500 €), 0 offene Position(en), 0 Aktion(en), US-Börse zu – nur Krypto
+2026-12-24 07:31:22 [ruecksetzer] Durchlauf fertig: Wert 337.34 € (Start 500 €), 0 offene Position(en), 0 Aktion(en), US-Börse zu – nur Krypto
