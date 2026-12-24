@@ -1134,3 +1134,8 @@
 2026-12-24 07:31:22 [ruecksetzer] Durchlauf fertig: Wert 337.34 € (Start 500 €), 0 offene Position(en), 0 Aktion(en), US-Börse zu – nur Krypto
 2026-12-24 15:16:02 [momentum] Durchlauf fertig: Wert 467.09 € (Start 500 €), 0 offene Position(en), 0 Aktion(en), US-Börse zu – nur Krypto
 2026-12-24 15:16:03 [ruecksetzer] Durchlauf fertig: Wert 337.34 € (Start 500 €), 0 offene Position(en), 0 Aktion(en), US-Börse zu – nur Krypto
+2026-12-24 20:59:44 [momentum] Durchlauf fertig: Wert 467.09 € (Start 500 €), 0 offene Position(en), 0 Aktion(en), US-Börse zu – nur Krypto
+2026-12-24 20:59:46 [ruecksetzer] Kauf DOGE/USD: RSI 22 (überverkauft), Kurs nahe Trend-EMA100
+2026-12-24 20:59:46 [ruecksetzer] Kauf ETH/USD: RSI 25 (überverkauft), Kurs nahe Trend-EMA100
+2026-12-24 20:59:46 [ruecksetzer] Kauf LINK/USD: RSI 27 (überverkauft), Kurs nahe Trend-EMA100
+2026-12-24 20:59:46 [ruecksetzer] Durchlauf fertig: Wert 337.34 € (Start 500 €), 0 offene Position(en), 3 Aktion(en), US-Börse zu – nur Krypto
