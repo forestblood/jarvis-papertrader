@@ -3,7 +3,7 @@ type: topic
 tags: [finanzen, trading]
 ---
 
-# Probehandel – Stand 2026-12-25 00:57
+# Probehandel – Stand 2026-12-25 05:11
 
 Simulation mit virtuellem Geld bei Alpaca (Paper Trading), kein echtes Geld. Jede Order kostet hier wie bei Trade Republic 1 €.
 
@@ -17,12 +17,13 @@ Simulation mit virtuellem Geld bei Alpaca (Paper Trading), kein echtes Geld. Jed
 
 | Startkapital | Wert jetzt | Rendite | Trades | Gewinnquote | Gebühren |
 |---|---|---|---|---|---|
-| 500 € | 284.69 € | -43.06 % | 76 | 0.0 % | 153.00 € |
+| 500 € | 333.46 € | -33.31 % | 77 | 0.0 % | 154.00 € |
 
 ## Letzte Ausführungen
 
 | Zeit | Strategie | Symbol | Seite | Betrag | Ergebnis | Grund |
 |---|---|---|---|---|---|---|
+| 2026-12-25 00:57 | ruecksetzer | LINKUSD | Verkauf | 49.77 € | -1.16 € | RSI 57 erholt (+0.6 %) |
 | 2026-12-25 00:57 | ruecksetzer | ETHUSD | Verkauf | 49.79 € | -1.1 € | RSI 60 erholt (+1.5 %) |
 | 2026-12-25 00:57 | ruecksetzer | DOGEUSD | Verkauf | 49.67 € | -1.19 € | RSI 63 erholt (+1.4 %) |
 | 2026-12-24 20:59 | ruecksetzer | LINKUSD | Kauf | 49.06 € |  | RSI 27 (überverkauft), Kurs nahe Trend-EMA100 |
@@ -37,4 +38,3 @@ Simulation mit virtuellem Geld bei Alpaca (Paper Trading), kein echtes Geld. Jed
 | 2026-12-21 20:39 | ruecksetzer | ETHUSD | Verkauf | 48.21 € | -2.64 € | Haltedauer 17 h erreicht (-1.3 %) |
 | 2026-12-21 20:39 | ruecksetzer | BTCUSD | Verkauf | 48.00 € | -2.95 € | Haltedauer 17 h erreicht (-1.8 %) |
 | 2026-12-21 20:39 | ruecksetzer | AVAXUSD | Verkauf | 47.40 € | -3.31 € | Stop-Loss bei -2.8 % |
-| 2026-12-21 03:57 | ruecksetzer | ETHUSD | Kauf | 49.04 € |  | RSI 20 (überverkauft), Kurs nahe Trend-EMA100 |

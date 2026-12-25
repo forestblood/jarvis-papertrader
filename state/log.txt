@@ -1144,3 +1144,5 @@
 2026-12-25 00:57:04 [ruecksetzer] Verkauf ETH/USD: RSI 60 erholt (+1.5 %)
 2026-12-25 00:57:04 [ruecksetzer] Verkauf LINK/USD: RSI 57 erholt (+0.6 %)
 2026-12-25 00:57:04 [ruecksetzer] Durchlauf fertig: Wert 335.66 € (Start 500 €), 3 offene Position(en), 3 Aktion(en), US-Börse zu – nur Krypto
+2026-12-25 05:11:37 [momentum] Durchlauf fertig: Wert 467.09 € (Start 500 €), 0 offene Position(en), 0 Aktion(en), US-Börse zu – nur Krypto
+2026-12-25 05:11:37 [ruecksetzer] Durchlauf fertig: Wert 333.46 € (Start 500 €), 0 offene Position(en), 0 Aktion(en), US-Börse zu – nur Krypto

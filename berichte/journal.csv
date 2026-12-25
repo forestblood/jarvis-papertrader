@@ -176,3 +176,4 @@ zeit,strategie,symbol,seite,menge,preis_usd,betrag_eur,gebuehr_eur,ergebnis_eur,
 2026-12-24 20:59,ruecksetzer,LINKUSD,Kauf,6.99335,7.7863,49.06,1.00,,"RSI 27 (überverkauft), Kurs nahe Trend-EMA100"
 2026-12-25 00:57,ruecksetzer,DOGEUSD,Verkauf,1099.66,0.0501,49.67,1.00,-1.19,RSI 63 erholt (+1.4 %)
 2026-12-25 00:57,ruecksetzer,ETHUSD,Verkauf,0.0353892,1561.8000,49.79,1.00,-1.1,RSI 60 erholt (+1.5 %)
+2026-12-25 00:57,ruecksetzer,LINKUSD,Verkauf,6.97587,7.9192,49.77,1.00,-1.16,RSI 57 erholt (+0.6 %)
