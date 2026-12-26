@@ -177,3 +177,4 @@ zeit,strategie,symbol,seite,menge,preis_usd,betrag_eur,gebuehr_eur,ergebnis_eur,
 2026-12-25 00:57,ruecksetzer,DOGEUSD,Verkauf,1099.66,0.0501,49.67,1.00,-1.19,RSI 63 erholt (+1.4 %)
 2026-12-25 00:57,ruecksetzer,ETHUSD,Verkauf,0.0353892,1561.8000,49.79,1.00,-1.1,RSI 60 erholt (+1.5 %)
 2026-12-25 00:57,ruecksetzer,LINKUSD,Verkauf,6.97587,7.9192,49.77,1.00,-1.16,RSI 57 erholt (+0.6 %)
+2026-12-26 16:20,momentum,ETHUSD,Kauf,0.0344596,1579.4460,49.03,1.00,,"Ausbruch über 60-Min-Hoch 1578.24, Volumen 1237.9x"
