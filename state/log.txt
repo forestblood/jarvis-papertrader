@@ -1163,3 +1163,6 @@
 2026-12-26 20:28:49 [ruecksetzer] Durchlauf fertig: Wert 333.46 € (Start 500 €), 0 offene Position(en), 0 Aktion(en), US-Börse zu – nur Krypto
 2026-12-26 23:56:10 [momentum] Durchlauf fertig: Wert 465.75 € (Start 500 €), 1 offene Position(en), 0 Aktion(en), US-Börse zu – nur Krypto
 2026-12-26 23:56:10 [ruecksetzer] Durchlauf fertig: Wert 333.46 € (Start 500 €), 0 offene Position(en), 0 Aktion(en), US-Börse zu – nur Krypto
+2026-12-27 03:08:44 [momentum] Verkauf ETH/USD: Haltedauer 11 h erreicht (+0.2 %)
+2026-12-27 03:08:44 [momentum] Durchlauf fertig: Wert 466.08 € (Start 500 €), 1 offene Position(en), 1 Aktion(en), US-Börse zu – nur Krypto
+2026-12-27 03:08:44 [ruecksetzer] Durchlauf fertig: Wert 333.46 € (Start 500 €), 0 offene Position(en), 0 Aktion(en), US-Börse zu – nur Krypto

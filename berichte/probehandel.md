@@ -3,7 +3,7 @@ type: topic
 tags: [finanzen, trading]
 ---
 
-# Probehandel – Stand 2026-12-26 23:56
+# Probehandel – Stand 2026-12-27 03:08
 
 Simulation mit virtuellem Geld bei Alpaca (Paper Trading), kein echtes Geld. Jede Order kostet hier wie bei Trade Republic 1 €.
 
@@ -11,13 +11,7 @@ Simulation mit virtuellem Geld bei Alpaca (Paper Trading), kein echtes Geld. Jed
 
 | Startkapital | Wert jetzt | Rendite | Trades | Gewinnquote | Gebühren |
 |---|---|---|---|---|---|
-| 500 € | 465.75 € | -6.85 % | 12 | 0.0 % | 25.00 € |
-
-Offene Positionen:
-
-| Symbol | Wert | Ergebnis |
-|---|---|---|
-| ETHUSD | 48.69 € | -0.46 % |
+| 500 € | 464.96 € | -7.01 % | 13 | 0.0 % | 26.00 € |
 
 ## Rücksetzer kaufen
 
@@ -29,6 +23,7 @@ Offene Positionen:
 
 | Zeit | Strategie | Symbol | Seite | Betrag | Ergebnis | Grund |
 |---|---|---|---|---|---|---|
+| 2026-12-27 03:08 | momentum | ETHUSD | Verkauf | 48.91 € | -1.97 € | Haltedauer 11 h erreicht (+0.2 %) |
 | 2026-12-26 16:20 | momentum | ETHUSD | Kauf | 49.03 € |  | Ausbruch über 60-Min-Hoch 1578.24, Volumen 1237.9x |
 | 2026-12-25 00:57 | ruecksetzer | LINKUSD | Verkauf | 49.77 € | -1.16 € | RSI 57 erholt (+0.6 %) |
 | 2026-12-25 00:57 | ruecksetzer | ETHUSD | Verkauf | 49.79 € | -1.1 € | RSI 60 erholt (+1.5 %) |
@@ -43,4 +38,3 @@ Offene Positionen:
 | 2026-12-23 02:13 | ruecksetzer | SOLUSD | Kauf | 49.03 € |  | RSI 28 (überverkauft), Kurs nahe Trend-EMA100 |
 | 2026-12-23 02:13 | ruecksetzer | LINKUSD | Kauf | 49.05 € |  | RSI 28 (überverkauft), Kurs nahe Trend-EMA100 |
 | 2026-12-21 20:39 | ruecksetzer | ETHUSD | Verkauf | 48.21 € | -2.64 € | Haltedauer 17 h erreicht (-1.3 %) |
-| 2026-12-21 20:39 | ruecksetzer | BTCUSD | Verkauf | 48.00 € | -2.95 € | Haltedauer 17 h erreicht (-1.8 %) |
