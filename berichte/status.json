@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-28 04:08",
+ "stand": "2026-12-28 12:14",
  "hinweis": "Probehandel bei Alpaca (Paper). Kein echtes Geld. Gebühren wie Trade Republic simuliert (1 € je Order).",
  "strategien": {
   "momentum": {
@@ -26,44 +26,16 @@
   },
   "ruecksetzer": {
    "start_eur": 500,
-   "wert_eur": 329.6,
-   "rendite_prozent": -34.08,
-   "bargeld_eur": 183.45,
-   "gebuehren_eur": 157.0,
-   "trades_abgeschlossen": 77,
+   "wert_eur": 277.49,
+   "rendite_prozent": -44.5,
+   "bargeld_eur": 277.49,
+   "gebuehren_eur": 159.0,
+   "trades_abgeschlossen": 79,
    "gewinnquote_prozent": 0.0,
-   "ergebnis_heute_eur": 0,
+   "ergebnis_heute_eur": -5.68,
    "bester_trade_eur": -0.0,
    "schlechtester_trade_eur": -4.26,
-   "positionen": [
-    {
-     "symbol": "AVAXUSD",
-     "menge": 9.541862372,
-     "seit": "2026-12-27T23:31:21.159029+00:00",
-     "einstand_usd": 5.6827,
-     "kurs_usd": 5.696,
-     "wert_eur": 48.96,
-     "ergebnis_prozent": 0.23
-    },
-    {
-     "symbol": "BTCUSD",
-     "menge": 0.001107355,
-     "seit": "2026-12-27T23:31:21.159029+00:00",
-     "einstand_usd": 49031.6,
-     "kurs_usd": 48444.99,
-     "wert_eur": 48.33,
-     "ergebnis_prozent": -1.2
-    },
-    {
-     "symbol": "DOGEUSD",
-     "menge": 1133.542919376,
-     "seit": "2026-12-27T23:31:21.159029+00:00",
-     "einstand_usd": 0.0479,
-     "kurs_usd": 0.0478,
-     "wert_eur": 48.86,
-     "ergebnis_prozent": -0.03
-    }
-   ],
+   "positionen": [],
    "gesperrt": null,
    "name": "Rücksetzer kaufen",
    "regeln": {
