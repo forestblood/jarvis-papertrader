@@ -188,3 +188,6 @@ zeit,strategie,symbol,seite,menge,preis_usd,betrag_eur,gebuehr_eur,ergebnis_eur,
 2026-12-31 17:41,ruecksetzer,AVAXUSD,Kauf,9.9014,5.4873,48.95,1.00,,"RSI 24 (überverkauft), Kurs nahe Trend-EMA100"
 2026-12-31 17:41,ruecksetzer,BTCUSD,Kauf,0.00110711,49160.6980,49.03,1.00,,"RSI 25 (überverkauft), Kurs nahe Trend-EMA100"
 2026-12-31 17:41,ruecksetzer,DOGEUSD,Kauf,1178.76,0.0462,49.03,1.00,,"RSI 20 (überverkauft), Kurs nahe Trend-EMA100"
+2026-12-31 23:13,ruecksetzer,AVAXUSD,Verkauf,9.87665,5.5416,49.31,1.00,-1.59,RSI 69 erholt (+1.1 %)
+2026-12-31 23:13,ruecksetzer,BTCUSD,Verkauf,0.00110434,49547.7000,49.30,1.00,-1.6,RSI 71 erholt (+0.5 %)
+2026-12-31 23:13,ruecksetzer,DOGEUSD,Verkauf,1175.82,0.0462,48.90,1.00,-2.07,RSI 67 erholt (-0.3 %)

@@ -1209,3 +1209,8 @@
 2026-12-31 17:41:57 [ruecksetzer] Kauf BTC/USD: RSI 25 (überverkauft), Kurs nahe Trend-EMA100
 2026-12-31 17:41:57 [ruecksetzer] Kauf DOGE/USD: RSI 20 (überverkauft), Kurs nahe Trend-EMA100
 2026-12-31 17:41:57 [ruecksetzer] Durchlauf fertig: Wert 324.64 € (Start 500 €), 0 offene Position(en), 3 Aktion(en)
+2026-12-31 23:13:43 [momentum] Durchlauf fertig: Wert 464.96 € (Start 500 €), 0 offene Position(en), 0 Aktion(en), US-Börse zu – nur Krypto
+2026-12-31 23:13:44 [ruecksetzer] Verkauf AVAX/USD: RSI 69 erholt (+1.1 %)
+2026-12-31 23:13:44 [ruecksetzer] Verkauf BTC/USD: RSI 71 erholt (+0.5 %)
+2026-12-31 23:13:44 [ruecksetzer] Verkauf DOGE/USD: RSI 67 erholt (-0.3 %)
+2026-12-31 23:13:44 [ruecksetzer] Durchlauf fertig: Wert 321.88 € (Start 500 €), 3 offene Position(en), 3 Aktion(en), US-Börse zu – nur Krypto
