@@ -1214,3 +1214,5 @@
 2026-12-31 23:13:44 [ruecksetzer] Verkauf BTC/USD: RSI 71 erholt (+0.5 %)
 2026-12-31 23:13:44 [ruecksetzer] Verkauf DOGE/USD: RSI 67 erholt (-0.3 %)
 2026-12-31 23:13:44 [ruecksetzer] Durchlauf fertig: Wert 321.88 € (Start 500 €), 3 offene Position(en), 3 Aktion(en), US-Börse zu – nur Krypto
+2027-01-01 03:44:08 [momentum] Durchlauf fertig: Wert 464.96 € (Start 500 €), 0 offene Position(en), 0 Aktion(en), US-Börse zu – nur Krypto
+2027-01-01 03:44:08 [ruecksetzer] Durchlauf fertig: Wert 319.14 € (Start 500 €), 0 offene Position(en), 0 Aktion(en), US-Börse zu – nur Krypto
